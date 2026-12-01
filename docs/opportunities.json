@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T19:53:42.158639+00:00",
+  "generated_at": "2026-12-01T00:56:50.899165+00:00",
   "counts": {
-    "total": 45,
-    "new": 0
+    "total": 47,
+    "new": 6
   },
   "health": {
     "ok": 22,
@@ -17,13 +17,13 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 184,
+        "count": 175,
         "error": ""
       },
       {
         "source": "San Francisco CA — Open Bids",
         "ok": true,
-        "count": 37,
+        "count": 35,
         "error": ""
       },
       {
@@ -113,31 +113,31 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 164,
+        "count": 162,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 35,
+        "count": 33,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 23,
+        "count": 20,
         "error": ""
       },
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 25,
+        "count": 27,
         "error": ""
       },
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 8,
+        "count": 9,
         "error": ""
       },
       {
@@ -151,13 +151,13 @@
   "product_themes": [
     {
       "name": "Cloud Migration & Modernization",
-      "opportunity_count": 4,
-      "agency_count": 2,
+      "opportunity_count": 5,
+      "agency_count": 3,
       "state_count": 1,
       "states": [
         "CA"
       ],
-      "demand_score": 7,
+      "demand_score": 10,
       "examples": [
         {
           "title": "Entra ID Single Sign-on (SSO) Migration",
@@ -187,6 +187,15 @@
           "source_name": "Los Angeles County CA — RAMP Open Bids"
         },
         {
+          "title": "RFB 6267 - Elevator Modernization",
+          "agency": "County of Ventura, CA",
+          "state": "CA",
+          "url": "https://ventura.bonfirehub.com/opportunities/259013",
+          "due_date": "2026-12-31",
+          "it_score": 51,
+          "source_name": "Bonfire — County of Ventura, CA"
+        },
+        {
           "title": "Alternative Design Build | RFQ #R-27023 - Menlo Avenue Elementary | Seismic Modernization Project",
           "agency": "LAUSD",
           "state": "CA",
@@ -198,8 +207,8 @@
       ]
     },
     {
-      "name": "ERP / Finance / HR",
-      "opportunity_count": 2,
+      "name": "Permitting & Licensing",
+      "opportunity_count": 3,
       "agency_count": 2,
       "state_count": 1,
       "states": [
@@ -208,22 +217,31 @@
       "demand_score": 7,
       "examples": [
         {
-          "title": "RFP2358982691 ERP Requirement Development and Selection Support",
-          "agency": "LAUSD",
+          "title": "OCA POL | TM3 – Omnissa Software License Renewal",
+          "agency": "Office of Contract Administration",
           "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000nbbysIAA",
-          "due_date": "2026-12-01",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012291&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-04",
           "it_score": 57,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
+          "source_name": "San Francisco CA — Open Bids"
         },
         {
-          "title": "RFB-IS-27200357 - (ERP)THERAPY TRAINING EXPOSURE&RESPONSE PREVENTION - Closing: 11/30/2026 12:00 PM",
-          "agency": "Los Angeles County",
+          "title": "OCA POL | TM3 –Everlaw Software License",
+          "agency": "Office of Contract Administration",
           "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000ooOySIAU",
-          "due_date": "2026-11-30",
-          "it_score": 51,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012289&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-04",
+          "it_score": 57,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "Asbestos Abatement w/ Hazardous Materials Job Order Contracts (JOC 2720 and 2721) - Class C21/C22 License",
+          "agency": "County of San Mateo",
+          "state": "CA",
+          "url": "https://procurement.opengov.com/portal/smcgov/projects/322004",
+          "due_date": "2026-12-10",
+          "it_score": 36,
+          "source_name": "OpenGov — County of San Mateo, CA"
         }
       ]
     }
@@ -377,27 +395,6 @@
       ]
     },
     {
-      "id": "hf3r-utnq:233152",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200356 - 2710017-Talend SW (Data Integration ETL SW) Renewal - Closing: 11/30/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000ooOyPIAU",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-19",
-      "due_date": "2026-11-30",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-11-19",
-      "matched_keywords": [
-        "integration",
-        "data"
-      ]
-    },
-    {
       "id": "hf3r-utnq:232692",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFP2358982691 ERP Requirement Development and Selection Support",
@@ -416,6 +413,48 @@
       "matched_keywords": [
         "development",
         "erp"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012291",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA POL | TM3 – Omnissa Software License Renewal",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012291&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-25",
+      "due_date": "2026-12-04",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "software",
+        "license"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012289",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA POL | TM3 –Everlaw Software License",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012289&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-25",
+      "due_date": "2026-12-04",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "software",
+        "license"
       ]
     },
     {
@@ -519,66 +558,6 @@
       "first_seen": "2026-10-16",
       "matched_keywords": [
         "development"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:233155",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200357 - (ERP)THERAPY TRAINING EXPOSURE&RESPONSE PREVENTION - Closing: 11/30/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000ooOySIAU",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-19",
-      "due_date": "2026-11-30",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-19",
-      "matched_keywords": [
-        "erp"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:233109",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200337 - 2710002 Lenovo Absolute Software - Closing: 11/30/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000ogsf7IAA",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-17",
-      "due_date": "2026-11-30",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-17",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "eshn-8t3a:SFGOV~0000012277",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA DT | TM3 Trinzic 1425 Software Subscription",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012277&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-19",
-      "due_date": "2026-11-30",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-23",
-      "matched_keywords": [
-        "software"
       ]
     },
     {
@@ -722,6 +701,46 @@
       ]
     },
     {
+      "id": "opengov:smcgov:329570",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "NCRIC OSINT Industries subscription 2027",
+      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC), the County of San Mateo is seeking quotations for the NCRIC's annual subscription of software and services from OSINT Industries. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/329570",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-29",
+      "due_date": "2026-12-13",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:329569",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "NCRIC Thomson Reuters CLEAR Renewal 2027",
+      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC), the County of San Mateo is seeking quotations for annual renewal of the NCRIC's software and support subscription for the CLEAR Law Enforcement Investigate platform. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/329569",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-29",
+      "due_date": "2026-12-13",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233214",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "FORMAL 2710075 EDWIN MARKHAM MS WALK-IN FREEZER MODERNIZATION (PSA)",
@@ -739,6 +758,26 @@
       "first_seen": "2026-11-23",
       "matched_keywords": [
         "modernization"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:318454",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "Coyote Point Marina - Diving and Salvage Services",
+      "description": "The County of San Mateo (“County”) covers most of the San Francisco Peninsula. The region covers 744 mi 2 and is home to approximately 750,000 residents. The County is made up of 20 incorporated cities. The County provides for the health and welfare of all people within its borders and serves as the local government for the unincorporated areas. Innovation thrives here in industries including bioscience, computer software, green technology, hospitality, financial management, health care, education, and transportation. The County prides itself on how that prosperity fosters its commitment to protecting and enhancing the health, safety, welfare, and natural resources of the community. The San Mateo County Parks Department (“Department”) serves nearly three million visitors every year. Visitors have many options when visiting the County’s unique park system. With 24 parks and recreation areas, over 16,000 acres of park land, and 190 miles of trail, the Department provides healthy outdoor activities, educational opportunities, and lasting memories. Due to the diversity of the park system, visitors can enjoy an array of recreational opportunities, including walking; running; hiking; biking; picnicking; horseback riding; sailing; kite surfing; fishing; camping; gardening; tidepooling; volunteering; learning; sports courts; and playing on playgrounds.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/318454",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP-00176",
+      "posted_date": "2026-10-19",
+      "due_date": "2026-12-17",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -779,6 +818,26 @@
       "first_seen": "2026-11-23",
       "matched_keywords": [
         "software"
+      ]
+    },
+    {
+      "id": "bonfire:ventura:259013",
+      "source_name": "Bonfire — County of Ventura, CA",
+      "title": "RFB 6267 - Elevator Modernization",
+      "description": "RFB 6267 - Elevator Modernization",
+      "agency": "County of Ventura, CA",
+      "state": "CA",
+      "url": "https://ventura.bonfirehub.com/opportunities/259013",
+      "naics": "",
+      "psc": "",
+      "set_aside": "RFB 6267 - Elevator Modernization",
+      "posted_date": "",
+      "due_date": "2026-12-31",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-01",
+      "matched_keywords": [
+        "modernization"
       ]
     },
     {
@@ -991,27 +1050,6 @@
       ]
     },
     {
-      "id": "arcgis:Doc847596",
-      "source_name": "Washington DC — Solicitations (PASS)",
-      "title": "RFP - Provider Data Management System and Services",
-      "description": "RFP - Provider Data Management System and Services",
-      "agency": "Department of Health Care Finance",
-      "state": "DC",
-      "url": "https://ocp.dc.gov/service/solicitations",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-04",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-10-09",
-      "matched_keywords": [
-        "system",
-        "data"
-      ]
-    },
-    {
       "id": "opengov:pasadena:293584",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Rental Registry Database and Portal",
@@ -1030,6 +1068,27 @@
       "matched_keywords": [
         "portal",
         "database"
+      ]
+    },
+    {
+      "id": "arcgis:Doc847596",
+      "source_name": "Washington DC — Solicitations (PASS)",
+      "title": "RFP - Provider Data Management System and Services",
+      "description": "RFP - Provider Data Management System and Services",
+      "agency": "Department of Health Care Finance",
+      "state": "DC",
+      "url": "https://ocp.dc.gov/service/solicitations",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2027-01-08",
+      "it_score": 42,
+      "is_new": false,
+      "first_seen": "2026-10-09",
+      "matched_keywords": [
+        "system",
+        "data"
       ]
     },
     {

@@ -281,6 +281,9 @@
   "Bids&Tenders \u2014 Placer County, CA::bidsandtenders:placer:9ed85400-0ba9-4833-aaa9-83cb61299f19": {
     "first_seen": "2026-09-17"
   },
+  "Bonfire \u2014 County of Ventura, CA::bonfire:ventura:259013": {
+    "first_seen": "2026-12-01"
+  },
   "Cincinnati OH \u2014 Business Opportunities (Bids & RFPs)::pid3-z56k:10270190": {
     "first_seen": "2026-07-14"
   },
@@ -3188,6 +3191,9 @@
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:317859": {
     "first_seen": "2026-10-20"
   },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:318454": {
+    "first_seen": "2026-12-01"
+  },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:318905": {
     "first_seen": "2026-10-22"
   },
@@ -3232,6 +3238,12 @@
   },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:328167": {
     "first_seen": "2026-11-21"
+  },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:329569": {
+    "first_seen": "2026-12-01"
+  },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:329570": {
+    "first_seen": "2026-12-01"
   },
   "OpenGov \u2014 County of Santa Cruz, CA::opengov:santacruzcounty:287244": {
     "first_seen": "2026-09-16"
@@ -6769,6 +6781,12 @@
   },
   "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012277": {
     "first_seen": "2026-11-23"
+  },
+  "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012289": {
+    "first_seen": "2026-12-01"
+  },
+  "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012291": {
+    "first_seen": "2026-12-01"
   },
   "Texas \u2014 Spot Bid Fair FY2026::3iy3-r5vp:0000": {
     "first_seen": "2026-07-14"
