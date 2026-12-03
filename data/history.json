@@ -557,6 +557,9 @@
   "Delaware \u2014 Open Bids (Statewide)::2hnj-zwix:GSS27608A-DOC_DESTRUCT": {
     "first_seen": "2026-10-09"
   },
+  "Delaware \u2014 Open Bids (Statewide)::2hnj-zwix:GSS27783-BAS": {
+    "first_seen": "2026-12-03"
+  },
   "Delaware \u2014 Open Bids (Statewide)::2hnj-zwix:HSS26038-EMCCDDMS": {
     "first_seen": "2026-07-14"
   },
@@ -2338,6 +2341,9 @@
   },
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261118001": {
     "first_seen": "2026-11-24"
+  },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261127001": {
+    "first_seen": "2026-12-03"
   },
   "New York City \u2014 Current RFP (MOCS)::bzjf-rmtp:18-00033R": {
     "first_seen": "2026-07-14"

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T10:03:31.164876+00:00",
+  "generated_at": "2026-12-03T14:26:38.614239+00:00",
   "counts": {
-    "total": 45,
+    "total": 43,
     "new": 2
   },
   "health": {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 166,
+        "count": 168,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 500,
+        "count": 356,
         "error": ""
       },
       {
@@ -83,7 +83,7 @@
       {
         "source": "Delaware — Open Bids (Statewide)",
         "ok": true,
-        "count": 43,
+        "count": 42,
         "error": ""
       },
       {
@@ -107,25 +107,25 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 60,
+        "count": 58,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 161,
+        "count": 168,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 30,
+        "count": 34,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 18,
+        "count": 17,
         "error": ""
       },
       {
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 8,
+        "count": 7,
         "error": ""
       },
       {
@@ -149,54 +149,6 @@
     ]
   },
   "product_themes": [
-    {
-      "name": "Cloud Migration & Modernization",
-      "opportunity_count": 4,
-      "agency_count": 2,
-      "state_count": 1,
-      "states": [
-        "CA"
-      ],
-      "demand_score": 7,
-      "examples": [
-        {
-          "title": "Entra ID Single Sign-on (SSO) Migration",
-          "agency": "County of San Mateo",
-          "state": "CA",
-          "url": "https://procurement.opengov.com/portal/smcgov/projects/324853",
-          "due_date": "2026-12-08",
-          "it_score": 51,
-          "source_name": "OpenGov — County of San Mateo, CA"
-        },
-        {
-          "title": "FORMAL 2710075 EDWIN MARKHAM MS WALK-IN FREEZER MODERNIZATION (PSA)",
-          "agency": "LAUSD",
-          "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oytmPIAQ",
-          "due_date": "2026-12-16",
-          "it_score": 51,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
-        },
-        {
-          "title": "DESIGN BUILD | RFQ # R-27016 - 107TH STREET ELEMENTARY | SEISMIC MODERNIZATION PROJECT",
-          "agency": "LAUSD",
-          "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000n7pXpIAI",
-          "due_date": "2026-12-21",
-          "it_score": 51,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
-        },
-        {
-          "title": "Alternative Design Build | RFQ #R-27023 - Menlo Avenue Elementary | Seismic Modernization Project",
-          "agency": "LAUSD",
-          "state": "CA",
-          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oeaHhIAI",
-          "due_date": "2027-01-08",
-          "it_score": 51,
-          "source_name": "Los Angeles County CA — RAMP Open Bids"
-        }
-      ]
-    },
     {
       "name": "Permitting & Licensing",
       "opportunity_count": 3,
@@ -364,28 +316,6 @@
       ]
     },
     {
-      "id": "opengov:smcgov:328167",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "ServiceNow Maintenance - Reissued",
-      "description": "The County of San Mateo is seeking quotations for: ServiceNow Maintenance Services. The San Mateo County Sheriff’s Office utilizes a custom-built portal in ServiceNow for all Fiscal, Training, and Technical Services Unit related requests which are routed to each respective bureau. This system incorporates detailed workflows, approvals, and County and Sheriff’s Office procurement, training, and invoicing policies and procedures. Contractor must adhere to County Technology Services Department change request schedule and process. Contractor will provide upkeep, maintenance, and enhancements as needed to the ServiceNow application. Enhancements include, but are not limited to: Integration of Docusign electronic signature capability. Adjustments to existing approval workflows. Adjustments to existing PDF document generation functionality. Adjustments to existing email notifications. Creation of additional dashboards and reports. General administrative and support tasks, including: User roles and permissions Group management Changes to assignment and routing Manual case data updates as required. PREFERRED QUALIFICATIONS: Contractor must have provided ongoing ServiceNow maintenance for a customized platform for a local government entity for at least two years – preferably for a law enforcement agency. FEE: Costs should be billed at a flat hourly rate. Total hours will be shared between the Sheriff's Office Fiscal Bureau, Technical Services Unit, and Training Unit. Please complete the Pricing Bid Table in section 3 and please also upload your competitive pricing proposal. Proposals will be scored on Relevant Experience and Qualifications, Technical Expertise and Service Capabilities, Customer Support and Service Responsiveness, and Price/Hourly Rate.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/328167",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2027-RFP-Informal-00246",
-      "posted_date": "2026-11-20",
-      "due_date": "2026-12-05",
-      "it_score": 63,
-      "is_new": false,
-      "first_seen": "2026-11-21",
-      "matched_keywords": [
-        "application",
-        "integration",
-        "servicenow"
-      ]
-    },
-    {
       "id": "eshn-8t3a:SFGOV~0000012291",
       "source_name": "San Francisco CA — Open Bids",
       "title": "OCA POL | TM3 – Omnissa Software License Renewal",
@@ -531,26 +461,6 @@
       ]
     },
     {
-      "id": "opengov:pasadena:263470",
-      "source_name": "OpenGov — City of Pasadena, CA",
-      "title": "Wood Pole Inspection, Treatment, Repair, and UAV Inspection Services",
-      "description": "The City of Pasadena Water and Power Department (“PWP”) is seeking proposals from qualified and experienced firms to provide wood pole inspection, repair, restoration, treatment, and related reporting services for PWP’s electric distribution system. The selected firm will support PWP’s ongoing maintenance and compliance program for wood poles, including visual inspections, intrusive inspections, groundline inspections, preservative treatments, minor corrective repairs, pole reinforcement recommendations, installation of approved repair materials, and detailed reporting of observed conditions. PWP’s wood pole program is intended to support safe, reliable, and compliant operation of the electric distribution system in accordance with applicable requirements, including California Public Utilities Commission (“CPUC”) General Order 95, Rules for Overhead Electric Line Construction, and CPUC General Order 165, Inspection Requirements for Electric Distribution and Transmission Facilities. PWP’s system includes approximately 11,000 wood poles, including both municipally owned and jointly owned poles. A significant portion of the pole population is located in rear property or otherwise constrained access locations. The scope of services may include, but is not limited to, pole condition assessment, identification of structural damage or decay, inspection for General Order 95 infractions, groundline and below-ground inspections, preservative and fumigant treatment, installation of visibility strips, guy guards, ground molding, and pole tags where approved by PWP. The selected firm shall also provide detailed inspection records, photographs, condition ratings, repair recommendations, and electronic data deliverables in a format acceptable to PWP. In addition to conventional field inspection and treatment services, PWP intends to include drone or other unmanned aerial vehicle (“UAV”) inspection services under the resulting contract. UAV services may be used to supplement field inspections, improve access to difficult or hazardous locations, document pole-top conditions, capture high-resolution imagery, and support more efficient assessment of pole attachments, crossarms, hardware, conductors, insulators, and other visible overhead facilities. UAV services shall be performed by qualified, FAA-compliant personnel and in accordance with all applicable federal, state, and local requirements. The selected firm shall furnish all supervision, labor, materials, equipment, vehicles, tools, technology, software, transportation, permits, methods, processes, and incidentals necessary to complete the work in accordance with the final scope of services, applicable laws and regulations, industry standards, and PWP requirements.",
-      "agency": "City of Pasadena",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/pasadena/projects/263470",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2026-RFP-0272",
-      "posted_date": "2026-05-06",
-      "due_date": "2026-12-02",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-09-02",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233009",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200320 - FLASHPOINT IGNITE AND ECHOSEC ANNUAL SOFTWARE SUBSCRIPTION - Closing: 12/3/2026 12:00 PM",
@@ -571,23 +481,23 @@
       ]
     },
     {
-      "id": "opengov:smcgov:324853",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "Entra ID Single Sign-on (SSO) Migration",
-      "description": "The County of San Mateo (County) Technology Services Department (TSD) is seeking proposals from qualified vendors to assess and resolve any identified issues specific to Active Directory hybrid-synchronization with Entra ID and to replace the current single sign-on (SSO) platform with Entra ID. Proposers must demonstrate their capability to provide the requested products and services in response to this RFP. Evidence should include, but is not limited to, the proposer's expertise and experience in delivering similar products and services, along with the local availability of personnel and resources.",
-      "agency": "County of San Mateo",
+      "id": "opengov:pasadena:263470",
+      "source_name": "OpenGov — City of Pasadena, CA",
+      "title": "Wood Pole Inspection, Treatment, Repair, and UAV Inspection Services",
+      "description": "The City of Pasadena Water and Power Department (“PWP”) is seeking proposals from qualified and experienced firms to provide wood pole inspection, repair, restoration, treatment, and related reporting services for PWP’s electric distribution system. The selected firm will support PWP’s ongoing maintenance and compliance program for wood poles, including visual inspections, intrusive inspections, groundline inspections, preservative treatments, minor corrective repairs, pole reinforcement recommendations, installation of approved repair materials, and detailed reporting of observed conditions. PWP’s wood pole program is intended to support safe, reliable, and compliant operation of the electric distribution system in accordance with applicable requirements, including California Public Utilities Commission (“CPUC”) General Order 95, Rules for Overhead Electric Line Construction, and CPUC General Order 165, Inspection Requirements for Electric Distribution and Transmission Facilities. PWP’s system includes approximately 11,000 wood poles, including both municipally owned and jointly owned poles. A significant portion of the pole population is located in rear property or otherwise constrained access locations. The scope of services may include, but is not limited to, pole condition assessment, identification of structural damage or decay, inspection for General Order 95 infractions, groundline and below-ground inspections, preservative and fumigant treatment, installation of visibility strips, guy guards, ground molding, and pole tags where approved by PWP. The selected firm shall also provide detailed inspection records, photographs, condition ratings, repair recommendations, and electronic data deliverables in a format acceptable to PWP. In addition to conventional field inspection and treatment services, PWP intends to include drone or other unmanned aerial vehicle (“UAV”) inspection services under the resulting contract. UAV services may be used to supplement field inspections, improve access to difficult or hazardous locations, document pole-top conditions, capture high-resolution imagery, and support more efficient assessment of pole attachments, crossarms, hardware, conductors, insulators, and other visible overhead facilities. UAV services shall be performed by qualified, FAA-compliant personnel and in accordance with all applicable federal, state, and local requirements. The selected firm shall furnish all supervision, labor, materials, equipment, vehicles, tools, technology, software, transportation, permits, methods, processes, and incidentals necessary to complete the work in accordance with the final scope of services, applicable laws and regulations, industry standards, and PWP requirements.",
+      "agency": "City of Pasadena",
       "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/324853",
+      "url": "https://procurement.opengov.com/portal/pasadena/projects/263470",
       "naics": "",
       "psc": "",
-      "set_aside": "TSD-20271945",
-      "posted_date": "2026-11-10",
-      "due_date": "2026-12-08",
+      "set_aside": "2026-RFP-0272",
+      "posted_date": "2026-05-06",
+      "due_date": "2026-12-04",
       "it_score": 51,
       "is_new": false,
-      "first_seen": "2026-11-11",
+      "first_seen": "2026-09-02",
       "matched_keywords": [
-        "migration"
+        "software"
       ]
     },
     {
@@ -862,7 +772,7 @@
       "psc": "20876, 20977, 91814, 91889, 94615, 96164, 97163",
       "set_aside": "",
       "posted_date": "2026-10-21",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-08",
       "it_score": 50,
       "is_new": false,
       "first_seen": "2026-10-21",
@@ -954,7 +864,7 @@
       "posted_date": "2026-12-01",
       "due_date": "2027-01-14",
       "it_score": 50,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-02",
       "matched_keywords": []
     },
@@ -1022,21 +932,42 @@
       ]
     },
     {
-      "id": "hf3r-utnq:233154",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200339 - COMPUTER - STORAGE - NUTANIX NX-3460S-G10 - Closing: 12/2/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000ooOyRIAU",
+      "id": "2hnj-zwix:GSS27783-BAS",
+      "source_name": "Delaware — Open Bids (Statewide)",
+      "title": "Building Automation Systems",
+      "description": "Building Automation Systems",
+      "agency": "GSS",
+      "state": "DE",
+      "url": "https://mmp.delaware.gov/Bids/Details/9416",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-11-19",
-      "due_date": "2026-12-02",
+      "posted_date": "2026-12-02",
+      "due_date": "2027-02-03",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-03",
+      "matched_keywords": [
+        "systems",
+        "automation"
+      ]
+    },
+    {
+      "id": "dg92-zbpx:20261127001",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "NAE FY 27 COMPUTER TECHNOLOGY SERVICE",
+      "description": "NAE FY 27 COMPUTER TECHNOLOGY SERVICE",
+      "agency": "Youth and Community Development",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-03",
+      "due_date": "2026-12-03",
       "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-19",
+      "is_new": true,
+      "first_seen": "2026-12-03",
       "matched_keywords": [
         "computer"
       ]
@@ -1135,30 +1066,10 @@
       "posted_date": "2026-11-30",
       "due_date": "2027-01-04",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-02",
       "matched_keywords": [
         "digital"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:231594",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "Information Technology Professional Services 2026",
-      "description": "Personal Services",
-      "agency": "Housing Department, Los Angeles",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000kDjfxIAC",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-16",
-      "due_date": "2027-01-12",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-16",
-      "matched_keywords": [
-        "information technology"
       ]
     },
     {
