@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T14:26:38.614239+00:00",
+  "generated_at": "2026-12-04T20:16:39.501696+00:00",
   "counts": {
-    "total": 43,
-    "new": 2
+    "total": 44,
+    "new": 3
   },
   "health": {
     "ok": 22,
@@ -11,13 +11,13 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 26,
+        "count": 30,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 168,
+        "count": 169,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 356,
+        "count": 313,
         "error": ""
       },
       {
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 58,
+        "count": 53,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 168,
+        "count": 172,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 34,
+        "count": 43,
         "error": ""
       },
       {
@@ -131,13 +131,13 @@
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": ""
       },
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 7,
+        "count": 8,
         "error": ""
       },
       {
@@ -461,26 +461,6 @@
       ]
     },
     {
-      "id": "hf3r-utnq:233009",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200320 - FLASHPOINT IGNITE AND ECHOSEC ANNUAL SOFTWARE SUBSCRIPTION - Closing: 12/3/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oNA5AIAW",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-10",
-      "due_date": "2026-12-03",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-10",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "opengov:pasadena:263470",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Wood Pole Inspection, Treatment, Repair, and UAV Inspection Services",
@@ -538,6 +518,46 @@
       "first_seen": "2026-10-28",
       "matched_keywords": [
         "modernization"
+      ]
+    },
+    {
+      "id": "arcgis:Doc857706",
+      "source_name": "Washington DC — Solicitations (PASS)",
+      "title": "DOC IT Hardware (Dell PE R760 Server) DCSS Vendors Category 7 IT Equipment and Software Only",
+      "description": "DOC IT Hardware (Dell PE R760 Server) DCSS Vendors Category 7 IT Equipment and Software Only",
+      "agency": "Department of Corrections",
+      "state": "DC",
+      "url": "https://ocp.dc.gov/service/solicitations",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-09",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "arcgis:Doc857118",
+      "source_name": "Washington DC — Solicitations (PASS)",
+      "title": "DHCD FY26 Laptops (DCSS IT Equipment & Software) Only DSSC Vendors",
+      "description": "DHCD FY26 Laptops (DCSS IT Equipment & Software) Only DSSC Vendors",
+      "agency": "Department of Housing and Community Development",
+      "state": "DC",
+      "url": "https://ocp.dc.gov/service/solicitations",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-11",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -698,6 +718,26 @@
       "first_seen": "2026-11-16",
       "matched_keywords": [
         "modernization"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:293038",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "Incarcerated Persons Commissary",
+      "description": "The San Mateo County Sheriff’s Office is seeking an experienced partner to fully manage its inmate commissary and accounting services for the Maple Street Correctional Center and Maguire Correctional Facility. The selected vendor will be responsible for providing comprehensive on-site operations, including weekly order fulfillment, mobile cart services, and dedicated personnel, while also supplying and maintaining the necessary hardware and software for an Inmate Accounting System that integrates seamlessly with existing jail management platforms. Offering an initial three-year contract with potential renewals, this solicitation provides a strong, long-term opportunity for qualified vendors with at least five years of correctional commissary experience to deliver quality products and fee-free banking services directly to the inmate population.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/293038",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP-00043",
+      "posted_date": "2026-08-12",
+      "due_date": "2027-01-09",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -945,31 +985,11 @@
       "posted_date": "2026-12-02",
       "due_date": "2027-02-03",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-03",
       "matched_keywords": [
         "systems",
         "automation"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:20261127001",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "NAE FY 27 COMPUTER TECHNOLOGY SERVICE",
-      "description": "NAE FY 27 COMPUTER TECHNOLOGY SERVICE",
-      "agency": "Youth and Community Development",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-03",
-      "due_date": "2026-12-03",
-      "it_score": 36,
-      "is_new": true,
-      "first_seen": "2026-12-03",
-      "matched_keywords": [
-        "computer"
       ]
     },
     {

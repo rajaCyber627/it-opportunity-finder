@@ -3128,6 +3128,9 @@
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:291623": {
     "first_seen": "2026-08-08"
   },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:293038": {
+    "first_seen": "2026-12-04"
+  },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:293579": {
     "first_seen": "2026-08-14"
   },
@@ -6973,5 +6976,11 @@
   },
   "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc853603": {
     "first_seen": "2026-10-29"
+  },
+  "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc857118": {
+    "first_seen": "2026-12-04"
+  },
+  "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc857706": {
+    "first_seen": "2026-12-04"
   }
 }
