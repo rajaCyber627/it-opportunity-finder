@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:16:39.501696+00:00",
+  "generated_at": "2026-12-05T19:50:48.134681+00:00",
   "counts": {
-    "total": 44,
-    "new": 3
+    "total": 40,
+    "new": 1
   },
   "health": {
     "ok": 22,
@@ -11,13 +11,13 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 30,
+        "count": 28,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 169,
+        "count": 171,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 313,
+        "count": 264,
         "error": ""
       },
       {
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 53,
+        "count": 48,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 172,
+        "count": 166,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 43,
+        "count": 41,
         "error": ""
       },
       {
@@ -148,47 +148,7 @@
       }
     ]
   },
-  "product_themes": [
-    {
-      "name": "Permitting & Licensing",
-      "opportunity_count": 3,
-      "agency_count": 2,
-      "state_count": 1,
-      "states": [
-        "CA"
-      ],
-      "demand_score": 7,
-      "examples": [
-        {
-          "title": "OCA POL | TM3 – Omnissa Software License Renewal",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012291&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-04",
-          "it_score": 57,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "OCA POL | TM3 –Everlaw Software License",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012289&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-04",
-          "it_score": 57,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "Asbestos Abatement w/ Hazardous Materials Job Order Contracts (JOC 2720 and 2721) - Class C21/C22 License",
-          "agency": "County of San Mateo",
-          "state": "CA",
-          "url": "https://procurement.opengov.com/portal/smcgov/projects/322004",
-          "due_date": "2026-12-10",
-          "it_score": 36,
-          "source_name": "OpenGov — County of San Mateo, CA"
-        }
-      ]
-    }
-  ],
+  "product_themes": [],
   "it_code_reference": [
     {
       "type": "NAICS",
@@ -316,48 +276,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012291",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA POL | TM3 – Omnissa Software License Renewal",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012291&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-25",
-      "due_date": "2026-12-04",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "software",
-        "license"
-      ]
-    },
-    {
-      "id": "eshn-8t3a:SFGOV~0000012289",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA POL | TM3 –Everlaw Software License",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012289&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-25",
-      "due_date": "2026-12-04",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "software",
-        "license"
-      ]
-    },
-    {
       "id": "opengov:pasadena:237617",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Advanced Metering Infrastructure (AMI) System and Installation Services",
@@ -461,26 +379,6 @@
       ]
     },
     {
-      "id": "opengov:pasadena:263470",
-      "source_name": "OpenGov — City of Pasadena, CA",
-      "title": "Wood Pole Inspection, Treatment, Repair, and UAV Inspection Services",
-      "description": "The City of Pasadena Water and Power Department (“PWP”) is seeking proposals from qualified and experienced firms to provide wood pole inspection, repair, restoration, treatment, and related reporting services for PWP’s electric distribution system. The selected firm will support PWP’s ongoing maintenance and compliance program for wood poles, including visual inspections, intrusive inspections, groundline inspections, preservative treatments, minor corrective repairs, pole reinforcement recommendations, installation of approved repair materials, and detailed reporting of observed conditions. PWP’s wood pole program is intended to support safe, reliable, and compliant operation of the electric distribution system in accordance with applicable requirements, including California Public Utilities Commission (“CPUC”) General Order 95, Rules for Overhead Electric Line Construction, and CPUC General Order 165, Inspection Requirements for Electric Distribution and Transmission Facilities. PWP’s system includes approximately 11,000 wood poles, including both municipally owned and jointly owned poles. A significant portion of the pole population is located in rear property or otherwise constrained access locations. The scope of services may include, but is not limited to, pole condition assessment, identification of structural damage or decay, inspection for General Order 95 infractions, groundline and below-ground inspections, preservative and fumigant treatment, installation of visibility strips, guy guards, ground molding, and pole tags where approved by PWP. The selected firm shall also provide detailed inspection records, photographs, condition ratings, repair recommendations, and electronic data deliverables in a format acceptable to PWP. In addition to conventional field inspection and treatment services, PWP intends to include drone or other unmanned aerial vehicle (“UAV”) inspection services under the resulting contract. UAV services may be used to supplement field inspections, improve access to difficult or hazardous locations, document pole-top conditions, capture high-resolution imagery, and support more efficient assessment of pole attachments, crossarms, hardware, conductors, insulators, and other visible overhead facilities. UAV services shall be performed by qualified, FAA-compliant personnel and in accordance with all applicable federal, state, and local requirements. The selected firm shall furnish all supervision, labor, materials, equipment, vehicles, tools, technology, software, transportation, permits, methods, processes, and incidentals necessary to complete the work in accordance with the final scope of services, applicable laws and regulations, industry standards, and PWP requirements.",
-      "agency": "City of Pasadena",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/pasadena/projects/263470",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2026-RFP-0272",
-      "posted_date": "2026-05-06",
-      "due_date": "2026-12-04",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-09-02",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233277",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200375 - O2723089,556-27031- SOFTWARE - MAINTENANCE - NUTANIX - Closing: 12/9/2026 12:00 PM",
@@ -534,7 +432,7 @@
       "posted_date": "",
       "due_date": "2026-12-09",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software"
@@ -554,7 +452,7 @@
       "posted_date": "",
       "due_date": "2026-12-11",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software"
@@ -734,7 +632,7 @@
       "posted_date": "2026-08-12",
       "due_date": "2027-01-09",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-04",
       "matched_keywords": [
         "software"
@@ -909,27 +807,6 @@
       "matched_keywords": []
     },
     {
-      "id": "hf3r-utnq:233203",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200345 - Imperva Web Application Firewall (WAF) & Services Renewal - Closing: 12/4/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oueIwIAI",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-21",
-      "due_date": "2026-12-04",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-11-21",
-      "matched_keywords": [
-        "application",
-        "web"
-      ]
-    },
-    {
       "id": "opengov:pasadena:293584",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Rental Registry Database and Portal",
@@ -990,26 +867,6 @@
       "matched_keywords": [
         "systems",
         "automation"
-      ]
-    },
-    {
-      "id": "arcgis:Doc852656",
-      "source_name": "Washington DC — Solicitations (PASS)",
-      "title": "MPD Integrated Transportation Safety Research, Data Analysis, MCSAP Program Management & Evaluation Services",
-      "description": "MPD Integrated Transportation Safety Research, Data Analysis, MCSAP Program Management & Evaluation Services",
-      "agency": "Metropolitan Police Department",
-      "state": "DC",
-      "url": "https://ocp.dc.gov/service/solicitations",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-04",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-21",
-      "matched_keywords": [
-        "data"
       ]
     },
     {
@@ -1088,6 +945,26 @@
       "it_score": 36,
       "is_new": false,
       "first_seen": "2026-12-02",
+      "matched_keywords": [
+        "digital"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233169",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "Graphic and Digital Designers RFQ (2026)",
+      "description": "Personal Services",
+      "agency": "Cultural Affairs",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000opGVnIAM",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-04",
+      "due_date": "2027-01-12",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-05",
       "matched_keywords": [
         "digital"
       ]
