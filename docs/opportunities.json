@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T19:50:48.134681+00:00",
+  "generated_at": "2026-12-06T19:50:25.533467+00:00",
   "counts": {
     "total": 40,
-    "new": 1
+    "new": 0
   },
   "health": {
     "ok": 22,
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 171,
+        "count": 177,
         "error": ""
       },
       {
@@ -107,7 +107,7 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 48,
+        "count": 47,
         "error": ""
       },
       {
@@ -963,7 +963,7 @@
       "posted_date": "2026-12-04",
       "due_date": "2027-01-12",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-05",
       "matched_keywords": [
         "digital"
