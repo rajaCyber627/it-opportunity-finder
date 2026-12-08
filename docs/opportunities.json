@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T19:50:25.533467+00:00",
+  "generated_at": "2026-12-08T01:12:17.798591+00:00",
   "counts": {
-    "total": 40,
-    "new": 0
+    "total": 43,
+    "new": 3
   },
   "health": {
     "ok": 22,
@@ -17,13 +17,13 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 177,
+        "count": 180,
         "error": ""
       },
       {
         "source": "San Francisco CA — Open Bids",
         "ok": true,
-        "count": 35,
+        "count": 36,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 264,
+        "count": 285,
         "error": ""
       },
       {
@@ -113,19 +113,19 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 166,
+        "count": 162,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 41,
+        "count": 44,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 17,
+        "count": 18,
         "error": ""
       },
       {
@@ -148,7 +148,69 @@
       }
     ]
   },
-  "product_themes": [],
+  "product_themes": [
+    {
+      "name": "Data / Analytics / Dashboards",
+      "opportunity_count": 2,
+      "agency_count": 2,
+      "state_count": 2,
+      "states": [
+        "CA",
+        "DC"
+      ],
+      "demand_score": 8,
+      "examples": [
+        {
+          "title": "OCA POL | Rubrik Data Platform",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012220&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-16",
+          "it_score": 42,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "RFP - Provider Data Management System and Services",
+          "agency": "Department of Health Care Finance",
+          "state": "DC",
+          "url": "https://ocp.dc.gov/service/solicitations",
+          "due_date": "2027-01-08",
+          "it_score": 42,
+          "source_name": "Washington DC — Solicitations (PASS)"
+        }
+      ]
+    },
+    {
+      "name": "Permitting & Licensing",
+      "opportunity_count": 2,
+      "agency_count": 2,
+      "state_count": 1,
+      "states": [
+        "CA"
+      ],
+      "demand_score": 7,
+      "examples": [
+        {
+          "title": "OCA POL| TM3 – Cellebrite Software License Renewal",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012297&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-11",
+          "it_score": 57,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "Asbestos Abatement w/ Hazardous Materials Job Order Contracts (JOC 2720 and 2721) - Class C21/C22 License",
+          "agency": "County of San Mateo",
+          "state": "CA",
+          "url": "https://procurement.opengov.com/portal/smcgov/projects/322004",
+          "due_date": "2026-12-10",
+          "it_score": 36,
+          "source_name": "OpenGov — County of San Mateo, CA"
+        }
+      ]
+    }
+  ],
   "it_code_reference": [
     {
       "type": "NAICS",
@@ -273,6 +335,27 @@
         "cloud",
         "saas",
         "integration"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012297",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA POL| TM3 – Cellebrite Software License Renewal",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012297&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-04",
+      "due_date": "2026-12-11",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "software",
+        "license"
       ]
     },
     {
@@ -434,6 +517,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012299",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA PUC | TM3 Rubrik Software & Support",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012299&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-03",
+      "due_date": "2026-12-10",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-08",
       "matched_keywords": [
         "software"
       ]
@@ -825,6 +928,27 @@
       "matched_keywords": [
         "portal",
         "database"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012220",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA POL | Rubrik Data Platform",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012220&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-02",
+      "due_date": "2026-12-16",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "data",
+        "platform"
       ]
     },
     {
