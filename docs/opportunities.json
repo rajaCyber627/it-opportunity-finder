@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T02:19:17.526745+00:00",
+  "generated_at": "2026-12-11T05:14:08.806377+00:00",
   "counts": {
-    "total": 41,
-    "new": 1
+    "total": 38,
+    "new": 2
   },
   "health": {
-    "ok": 22,
+    "ok": 21,
     "total": 23,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 26,
+        "count": 27,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 155,
+        "count": 153,
         "error": ""
       },
       {
@@ -59,14 +59,14 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 243,
+        "count": 228,
         "error": ""
       },
       {
         "source": "New York City — City Record (Procurement)",
-        "ok": true,
-        "count": 500,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24limit=500&%24where=section_name%3D%27Procurement%27&%24order=start_date+DESC"
       },
       {
         "source": "New York City — Current RFP (MOCS)",
@@ -113,13 +113,13 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 161,
+        "count": 159,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 44,
+        "count": 38,
         "error": ""
       },
       {
@@ -151,14 +151,14 @@
   "product_themes": [
     {
       "name": "Data / Analytics / Dashboards",
-      "opportunity_count": 2,
-      "agency_count": 2,
+      "opportunity_count": 3,
+      "agency_count": 3,
       "state_count": 2,
       "states": [
         "CA",
         "DC"
       ],
-      "demand_score": 8,
+      "demand_score": 11,
       "examples": [
         {
           "title": "OCA POL | Rubrik Data Platform",
@@ -177,6 +177,15 @@
           "due_date": "2027-01-08",
           "it_score": 42,
           "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "The Big Lift 2027-28 Initiative Support - Data Analytics, Collection and Management",
+          "agency": "County of San Mateo",
+          "state": "CA",
+          "url": "https://procurement.opengov.com/portal/smcgov/projects/308918",
+          "due_date": "2027-02-04",
+          "it_score": 42,
+          "source_name": "OpenGov — County of San Mateo, CA"
         }
       ]
     }
@@ -329,27 +338,6 @@
       ]
     },
     {
-      "id": "opengov:ocgov:324284",
-      "source_name": "OpenGov — County of Orange, CA",
-      "title": "HVAS BAS System Software Maintenance",
-      "description": "The County of Orange, Department Name , (hereinafter referred to as County) is requesting competitive bids from qualified vendors (hereinafter referred to as Bidder) for Project Title . The County has attempted to provide all information available. It is the responsibility of each Bidder to review, evaluate, and, where necessary, request any clarification prior to submission of a bid. The awarded Contract, (hereinafter referred to as Contract) will be between the County and awarded Bidder, (hereinafter referred to as Contractor) in accordance with the model contract terms, conditions and scope of work. This is a fully electronic solicitation – only electronic bids submitted through the County’s online bidding system will be allowed; no other form of bid submittals will be accepted. Prior to submitting a bid, Bidders are advised to carefully read the instructions below, including the model contract and any solicitation attachments and/or exhibits. For assistance on uploading proposals via County’s eProcurement Portal, please contact procurement-support@opengov.com or https://help.procurement.opengov.com/en/ . All questions or requests for interpretations must be received within this solicitation's Question & Answer section as specified in the solicitation. Respondents are not to contact other County personnel with any questions or clarifications concerning this solicitation.",
-      "agency": "County of Orange",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/ocgov/projects/324284",
-      "naics": "",
-      "psc": "",
-      "set_aside": "060-3171702-MB",
-      "posted_date": "2026-11-06",
-      "due_date": "2026-12-16",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-11-18",
-      "matched_keywords": [
-        "software",
-        "system"
-      ]
-    },
-    {
       "id": "opengov:pasadena:237617",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Advanced Metering Infrastructure (AMI) System and Installation Services",
@@ -432,26 +420,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012299",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 Rubrik Software & Support",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012299&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-03",
-      "due_date": "2026-12-10",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "arcgis:Doc857118",
       "source_name": "Washington DC — Solicitations (PASS)",
       "title": "DHCD FY26 Laptops (DCSS IT Equipment & Software) Only DSSC Vendors",
@@ -467,66 +435,6 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "opengov:smcgov:319724",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "Moving Services",
-      "description": "The County of San Mateo (the “County” or “SMC”) covers most of the San Francisco Peninsula. The region covers 744 square miles and is home to nearly 800,000 residents and 20 incorporated cities. The County provides for the health and welfare of all people within its borders and serves as the local government for the unincorporated areas. Innovation thrives here in industries including bioscience, computer software, green technology, hospitality, financial management, health care, education and transportation. The County prides itself on how that prosperity fosters its commitment to protecting and enhancing the health, safety, welfare and natural resources of the community. Formed in July 2014, the San Mateo County Sustainability Department strives to improve the sustainability of the County’s operations and the greater community through work that is designed to bring solutions today while solving for tomorrow. The Sustainability Department has programs to help the county both fight and prepare for climate change, ensure clean energy, water, and air, and conserve resources for future generations through waste reduction. The Sustainability Department has approximately 40 staff members and provides services in the following areas: Communications, Climate Resilience, Climate Protection, Waste Reduction, and Special Districts with similar but varying community needs. The department is seeking a vendor that can move office furnishings between and sometimes within buildings, including but not limited to technology items such office pods.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/319724",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-10-22",
-      "due_date": "2026-12-12",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-04",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "opengov:smcgov:329570",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "NCRIC OSINT Industries subscription 2027",
-      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC), the County of San Mateo is seeking quotations for the NCRIC's annual subscription of software and services from OSINT Industries. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/329570",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-29",
-      "due_date": "2026-12-13",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-01",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "opengov:smcgov:329569",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "NCRIC Thomson Reuters CLEAR Renewal 2027",
-      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC), the County of San Mateo is seeking quotations for annual renewal of the NCRIC's software and support subscription for the CLEAR Law Enforcement Investigate platform. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/329569",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-29",
-      "due_date": "2026-12-13",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-01",
       "matched_keywords": [
         "software"
       ]
@@ -567,6 +475,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-08",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233436",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200393 - 15755G-CELLEBRITE SOFTWARE RENEWALS - BRAND SPECIFIC - Closing: 12/16/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pkw3gIAA",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-10",
+      "due_date": "2026-12-16",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-11",
       "matched_keywords": [
         "software"
       ]
@@ -625,7 +553,7 @@
       "posted_date": "2026-12-09",
       "due_date": "2026-12-18",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-10",
       "matched_keywords": [
         "software"
@@ -943,6 +871,27 @@
       "matched_keywords": [
         "systems",
         "automation"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:308918",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "The Big Lift 2027-28 Initiative Support - Data Analytics, Collection and Management",
+      "description": "The Big Lift (TBL) seeks a highly qualified firm to support initiative-wide data collection, analytics, evaluation, and reporting to assess the impact of TBL investments, inform continuous improvement, and strengthen early literacy outcomes for children across San Mateo County. The selected firm will help TBL establish a comprehensive, data-informed approach that integrates information from multiple sources, supports ongoing cycles of inquiry, and translates findings into actionable insights for initiative leaders and partners. TBL anticipates an initial 12-month contract term, with the option to renew annually for up to four additional years. Approximately $180,000–$280,000 is available for the initial 12-month term. TBL may increase or decrease the contract amount and expand or reduce the scope of work during the contract period, subject to available funding and applicable County requirements. At a minimum, the selected firm will be expected to: Assess current data practices and develop a multi-year roadmap . Evaluate TBL’s existing data collection, management, analysis, and reporting practices and develop a multi-year roadmap with recommendations to strengthen data infrastructure, improve data quality and accessibility, and build capacity for data-informed decision-making. Integrate and analyze data from multiple sources. Develop and implement approaches to seamlessly integrate, analyze, and interpret data from diverse sources, including Student Information Systems (SIS), literacy assessments, surveys, observations, and other relevant program and outcome data. Develop and maintain interactive dashboards and reports. Create, enhance, and/or maintain three to five public facing dashboards that provide accessible, actionable insights into program implementation, student outcomes, and initiative-wide impact. These dashboards should build on TBL’s existing reporting tools, including its K–3 School Year Dashboard , Inspiring Summers Dashboard , and Preschool Dashboard . K–3 refers to kindergarten through third grade. Identify trends, relationships, and opportunities for improvement. Examine and synthesize data across programs, populations, and time periods to identify trends, patterns, correlations, and potential contributing factors associated with literacy outcomes. Where appropriate, apply rigorous evaluation methods to assess the extent to which TBL strategies contribute to observed outcomes. Translate findings into clear, actionable insights. Develop compelling visualizations, concise reports, and interactive data displays that communicate complex information in accessible, user-friendly formats. Where feasible, provide timely data updates to support ongoing monitoring, interpretation, and decision-making by TBL leadership and partners. Through this work, the selected firm will help TBL strengthen its capacity to measure progress toward initiative goals, understand the effectiveness of its investments, identify disparities and opportunities to advance equity, and use evidence to guide continuous improvement across its preschool–third-grade literacy continuum.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/308918",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP-00142",
+      "posted_date": "2026-09-28",
+      "due_date": "2027-02-04",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-11",
+      "matched_keywords": [
+        "data",
+        "analytics"
       ]
     },
     {
