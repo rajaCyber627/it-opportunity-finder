@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-11T05:14:08.806377+00:00",
+  "generated_at": "2026-12-12T05:01:38.386089+00:00",
   "counts": {
     "total": 38,
     "new": 2
   },
   "health": {
-    "ok": 21,
+    "ok": 22,
     "total": 23,
     "sources": [
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 27,
+        "count": 26,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 153,
+        "count": 152,
         "error": ""
       },
       {
@@ -59,14 +59,14 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 228,
+        "count": 164,
         "error": ""
       },
       {
         "source": "New York City — City Record (Procurement)",
-        "ok": false,
-        "count": 0,
-        "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24limit=500&%24where=section_name%3D%27Procurement%27&%24order=start_date+DESC"
+        "ok": true,
+        "count": 500,
+        "error": ""
       },
       {
         "source": "New York City — Current RFP (MOCS)",
@@ -107,37 +107,37 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 45,
+        "count": 46,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 159,
+        "count": 158,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 38,
+        "count": 28,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 14,
+        "count": 12,
         "error": ""
       },
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 25,
+        "count": 24,
         "error": ""
       },
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 8,
+        "count": 7,
         "error": ""
       },
       {
@@ -317,27 +317,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012297",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA POL| TM3 – Cellebrite Software License Renewal",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012297&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-04",
-      "due_date": "2026-12-11",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "software",
-        "license"
-      ]
-    },
-    {
       "id": "opengov:pasadena:237617",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Advanced Metering Infrastructure (AMI) System and Installation Services",
@@ -420,26 +399,6 @@
       ]
     },
     {
-      "id": "arcgis:Doc857118",
-      "source_name": "Washington DC — Solicitations (PASS)",
-      "title": "DHCD FY26 Laptops (DCSS IT Equipment & Software) Only DSSC Vendors",
-      "description": "DHCD FY26 Laptops (DCSS IT Equipment & Software) Only DSSC Vendors",
-      "agency": "Department of Housing and Community Development",
-      "state": "DC",
-      "url": "https://ocp.dc.gov/service/solicitations",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-11",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-04",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233414",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200384 - 27-0825-ABSOLUTE RESILIENCE SOFTWARE FOR CHROMBOOKS - BRAND - Closing: 12/14/2026 12:00 PM",
@@ -493,7 +452,7 @@
       "posted_date": "2026-12-10",
       "due_date": "2026-12-16",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-11",
       "matched_keywords": [
         "software"
@@ -600,6 +559,46 @@
       ]
     },
     {
+      "id": "opengov:smcgov:331893",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "Eucalyptus Tree Removal at San Pedro Valley Park",
+      "description": "The County of San Mateo (“County”) covers most of the San Francisco Peninsula. The region covers 744 mi 2 and is home to approximately 750,000 residents. The County is made up of 20 incorporated cities. The County provides for the health and welfare of all people within its borders and serves as the local government for the unincorporated areas. Innovation thrives here in industries including bioscience, computer software, green technology, hospitality, financial management, health care, education, and transportation. The County prides itself on how that prosperity fosters its commitment to protecting and enhancing the health, safety, welfare, and natural resources of the community. The San Mateo County Parks Department (“Department”) serves nearly three million visitors every year. Visitors have many options when visiting the County’s unique park system. With 24 parks and recreation areas, over 16,000 acres of park land, and 190 miles of trails, the Department provides healthy outdoor activities, educational opportunities, and lasting memories. Due to the diversity of the park system, visitors can enjoy an array of recreational opportunities, including walking; running; hiking; picnicking; horseback riding; kite surfing; fishing; camping; gardening; tide pooling; volunteering; learning; sports courts; and playing on playgrounds.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/331893",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP - Informal-00277",
+      "posted_date": "2026-12-07",
+      "due_date": "2026-12-23",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-12",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233470",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200397 - CYBERARK CONJUR ENTERPRISE SOFTWARE DISASTER RECOVERY (DR) - Closing: 12/29/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pojSnIAI",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-11",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-12",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233100",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "Alternative Design Build | RFQ #R-27023 - Menlo Avenue Elementary | Seismic Modernization Project",
@@ -700,24 +699,6 @@
       ]
     },
     {
-      "id": "planetbids:16151:144554",
-      "source_name": "PlanetBids — Santa Clara Valley Water District, CA",
-      "title": "Inland Feeder/San Bernardino Valley Municipal Water District (SBVMWD) Foothill Pump Station Intertie, Stage 1",
-      "description": "2049",
-      "agency": "Santa Clara Valley Water District, CA",
-      "state": "CA",
-      "url": "https://vendors.planetbids.com/portal/16151/bo/bo-detail/144554",
-      "naics": "",
-      "psc": "06037, 17567, 20424, 65800, 65880, 67053, 69032, 76023, 89500, 89509, 91200, 91340, 91438, 91485, 92531, 92935, 97534",
-      "set_aside": "",
-      "posted_date": "2026-08-04",
-      "due_date": "2026-12-17",
-      "it_score": 50,
-      "is_new": false,
-      "first_seen": "2026-08-05",
-      "matched_keywords": []
-    },
-    {
       "id": "planetbids:13982:148309",
       "source_name": "PlanetBids — Port of San Diego, CA",
       "title": "REGIONAL HARBOR MONITORING PROGRAM",
@@ -787,6 +768,24 @@
       "it_score": 50,
       "is_new": false,
       "first_seen": "2026-12-02",
+      "matched_keywords": []
+    },
+    {
+      "id": "planetbids:16151:144554",
+      "source_name": "PlanetBids — Santa Clara Valley Water District, CA",
+      "title": "Inland Feeder/San Bernardino Valley Municipal Water District (SBVMWD) Foothill Pump Station Intertie, Stage 1",
+      "description": "2049",
+      "agency": "Santa Clara Valley Water District, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/16151/bo/bo-detail/144554",
+      "naics": "",
+      "psc": "06037, 17567, 20424, 65800, 65880, 67053, 69032, 76023, 89500, 89509, 91200, 91340, 91438, 91485, 92531, 92935, 97534",
+      "set_aside": "",
+      "posted_date": "2026-08-04",
+      "due_date": "2027-01-26",
+      "it_score": 50,
+      "is_new": false,
+      "first_seen": "2026-08-05",
       "matched_keywords": []
     },
     {
@@ -887,7 +886,7 @@
       "posted_date": "2026-09-28",
       "due_date": "2027-02-04",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-11",
       "matched_keywords": [
         "data",

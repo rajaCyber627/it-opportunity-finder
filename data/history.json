@@ -1163,6 +1163,9 @@
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233436": {
     "first_seen": "2026-12-11"
   },
+  "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233470": {
+    "first_seen": "2026-12-12"
+  },
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:40831": {
     "first_seen": "2026-07-14"
   },
@@ -3274,6 +3277,9 @@
   },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:329570": {
     "first_seen": "2026-12-01"
+  },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:331893": {
+    "first_seen": "2026-12-12"
   },
   "OpenGov \u2014 County of Santa Cruz, CA::opengov:santacruzcounty:287244": {
     "first_seen": "2026-09-16"
