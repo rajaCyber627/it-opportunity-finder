@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:52:07.356055+00:00",
+  "generated_at": "2026-12-14T03:10:31.664144+00:00",
   "counts": {
     "total": 38,
     "new": 0
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 164,
+        "count": 168,
         "error": ""
       },
       {
@@ -119,7 +119,7 @@
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": ""
       },
       {
