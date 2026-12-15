@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T03:10:31.664144+00:00",
+  "generated_at": "2026-12-15T09:26:12.222596+00:00",
   "counts": {
-    "total": 38,
-    "new": 0
+    "total": 42,
+    "new": 8
   },
   "health": {
     "ok": 22,
@@ -11,7 +11,7 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 26,
+        "count": 24,
         "error": ""
       },
       {
@@ -23,7 +23,7 @@
       {
         "source": "San Francisco CA — Open Bids",
         "ok": true,
-        "count": 36,
+        "count": 43,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 168,
+        "count": 173,
         "error": ""
       },
       {
@@ -107,7 +107,7 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 46,
+        "count": 47,
         "error": ""
       },
       {
@@ -119,7 +119,7 @@
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 27,
+        "count": 30,
         "error": ""
       },
       {
@@ -399,46 +399,6 @@
       ]
     },
     {
-      "id": "hf3r-utnq:233414",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200384 - 27-0825-ABSOLUTE RESILIENCE SOFTWARE FOR CHROMBOOKS - BRAND - Closing: 12/14/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pdPxGIAU",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-08",
-      "due_date": "2026-12-14",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:233413",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200382 - 7682 - Software Subscription -FORCEPOINT-BRAND ONLY - Closing: 12/14/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pdPxFIAU",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-08",
-      "due_date": "2026-12-14",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233436",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200393 - 15755G-CELLEBRITE SOFTWARE RENEWALS - BRAND SPECIFIC - Closing: 12/16/2026 12:00 PM",
@@ -479,21 +439,41 @@
       ]
     },
     {
-      "id": "opengov:smcgov:318454",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "Coyote Point Marina - Diving and Salvage Services",
-      "description": "The County of San Mateo (“County”) covers most of the San Francisco Peninsula. The region covers 744 mi 2 and is home to approximately 750,000 residents. The County is made up of 20 incorporated cities. The County provides for the health and welfare of all people within its borders and serves as the local government for the unincorporated areas. Innovation thrives here in industries including bioscience, computer software, green technology, hospitality, financial management, health care, education, and transportation. The County prides itself on how that prosperity fosters its commitment to protecting and enhancing the health, safety, welfare, and natural resources of the community. The San Mateo County Parks Department (“Department”) serves nearly three million visitors every year. Visitors have many options when visiting the County’s unique park system. With 24 parks and recreation areas, over 16,000 acres of park land, and 190 miles of trail, the Department provides healthy outdoor activities, educational opportunities, and lasting memories. Due to the diversity of the park system, visitors can enjoy an array of recreational opportunities, including walking; running; hiking; biking; picnicking; horseback riding; sailing; kite surfing; fishing; camping; gardening; tidepooling; volunteering; learning; sports courts; and playing on playgrounds.",
-      "agency": "County of San Mateo",
+      "id": "eshn-8t3a:SFGOV~0000012316",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA PUC | TM3 - Qualtrax Ideagen Software LIC RNWL",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
       "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/318454",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012316&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
       "naics": "",
       "psc": "",
-      "set_aside": "2027-RFP-00176",
-      "posted_date": "2026-10-19",
+      "set_aside": "",
+      "posted_date": "2026-12-09",
+      "due_date": "2026-12-16",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012319",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA PUC | TM3 - Skillsoft Software & Services Rnwl",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012319&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-10",
       "due_date": "2026-12-17",
       "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-01",
+      "is_new": true,
+      "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
       ]
@@ -639,6 +619,26 @@
       ]
     },
     {
+      "id": "opengov:smcgov:282267",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "San Mateo County Resilient Business Program",
+      "description": "The County of San Mateo (the “County” or “SMC”) covers most of the San Francisco Peninsula. The region covers approximately 744 square miles and is home to nearly 800,000 residents and 20 incorporated cities. The County provides for the health and welfare of all people within its borders and serves as the local government for the unincorporated areas. Innovation thrives here in industries including bioscience, computer software, green technology, hospitality, financial management, health care, education and transportation. The County prides itself on how that prosperity fosters its commitment to protecting and enhancing the health, safety, welfare and natural resources of the community. Formed in 2014 as a part of the County Executive’s Office, the San Mateo County Sustainability Department strives to improve the sustainability of the County’s operations and the greater community through work that is designed to bring solutions today while solving for tomorrow. The Department has programs to help the County both fight and prepare for climate change, ensure clean energy, water, and air, and conserve resources for future generations through waste reduction. The Sustainability Department has approximately 35 staff members and provides services in the following areas: Communications, Climate Resilience, Climate Protection, Waste Reduction, and Special Districts with similar but varying community needs. The San Mateo County Sustainability Department is seeking proposals from qualified consultants to coordinate and administer the San Mateo County Resilient Business Program. Building on the County’s established Green Business Program (SMCGBP), the Resilient Business Program will integrate climate resilience and business preparedness with green business certification, helping businesses reduce environmental impacts while preparing for, withstanding, responding to, and recovering from climate-related hazards and other disruptions such as extreme heat, wildfire smoke, flooding, power outages, and poor air quality. The Green Business Program is part of the California Green Business Network and provides free assistance to participating businesses and organizations. The program works primarily with small and medium-sized businesses and has expanded to include eligible nonprofits, libraries, and County departments. Participants can achieve one of three levels of recognition (Entry Level, Certified, or Innovator) and receive technical assistance and financial incentives to implement environmentally preferable practices. The County seeks a consultant to provide integrated business resilience services, Green Business Program coordination and certification support, financial incentive administration, outreach and marketing, workforce development, and overall program management and reporting. During the first year, the consultant will work with the County to develop an integrated business resilience framework and pilot it with participating businesses, and to assess community needs and develop a Workforce Development Plan, with implementation expanding in subsequent years. The consultant will work closely with County staff, participating businesses, community-based organizations, utilities, and other partners to deliver an accessible and effective program. The aim of this project is to: Develop, pilot, and expand integrated business resilience services, including assessments, action planning, technical assistance, and referrals that help businesses prepare for and recover from climate-related hazards and other disruptions. Provide high-quality technical assistance and certification support that helps businesses achieve and maintain Green Business recognition and reduce energy, water, waste, emissions, and operating costs. Expand participation with a focus on small and medium-sized businesses in socially vulnerable and low-income communities, delivering services that are inclusive, accessible, and culturally and linguistically responsive, including in Spanish and Chinese. Strengthen outreach, marketing, and community partnerships to reach a diverse range of businesses throughout San Mateo County, including unincorporated areas, and raise consumer awareness of recognized businesses. Integrate workforce development initiatives that equip youth and young adults from priority and disadvantaged communities with skills and experience in business sustainability and climate resilience, and connect them to future employment and education opportunities. Track and demonstrate program outcomes through consistent data collection, reporting, and evaluation of participation, certifications, incentives, resilience measures, workforce outcomes, and environmental benefits. A successful result will be a well-managed and accessible Resilient Business Program that increases the number and diversity of participating businesses, delivers measurable environmental and climate resilience benefits, builds pathways for local youth and young adults, and effectively reaches communities and businesses that have historically had less access to sustainability and resilience resources.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/282267",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP-00077",
+      "posted_date": "2026-07-08",
+      "due_date": "2027-01-23",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
       "id": "opengov:naperville:328147",
       "source_name": "OpenGov — City of Naperville, IL",
       "title": "Smart Fault Indication Solution",
@@ -656,6 +656,26 @@
       "first_seen": "2026-11-23",
       "matched_keywords": [
         "integration"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233502",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "90935 Source-to-Pay(S2P) Software, Implementation,and Support Services",
+      "description": "Personal Services",
+      "agency": "Water & Power",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pxRN1IAM",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2027-02-02",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -753,6 +773,24 @@
       "matched_keywords": []
     },
     {
+      "id": "planetbids:29959:149001",
+      "source_name": "PlanetBids — City of Santa Barbara, CA",
+      "title": "Fire Alarm Panel Replacement at EEWRC",
+      "description": "Bid No. 6220",
+      "agency": "City of Santa Barbara, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/29959/bo/bo-detail/149001",
+      "naics": "",
+      "psc": "28000, 28500, 34000, 90630, 90728, 91082, 91438, 96218, 99000",
+      "set_aside": "",
+      "posted_date": "2026-12-11",
+      "due_date": "2027-01-13",
+      "it_score": 50,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": []
+    },
+    {
       "id": "planetbids:16151:148742",
       "source_name": "PlanetBids — Santa Clara Valley Water District, CA",
       "title": "Sepulveda Feeder WB-23A Service Connection",
@@ -806,6 +844,27 @@
       "first_seen": "2026-12-08",
       "matched_keywords": [
         "data",
+        "platform"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012286",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-10",
+      "due_date": "2026-12-17",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "license",
         "platform"
       ]
     },
@@ -894,23 +953,43 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012275",
+      "id": "eshn-8t3a:SFGOV~0000012317",
       "source_name": "San Francisco CA — Open Bids",
-      "title": "HSA | TM3 - ServiceNow Enhancements Project",
+      "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
       "description": "Seeking Bids",
-      "agency": "Human Services Agency",
+      "agency": "Office of Contract Administration",
       "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012275&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-11-18",
-      "due_date": "2026-12-14",
+      "posted_date": "2026-12-10",
+      "due_date": "2026-12-17",
       "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-11-23",
+      "is_new": true,
+      "first_seen": "2026-12-15",
       "matched_keywords": [
-        "servicenow"
+        "license"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012322",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA DT | TM3- Cisco DNA License Renewal",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012322&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-11",
+      "due_date": "2026-12-18",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "license"
       ]
     },
     {
