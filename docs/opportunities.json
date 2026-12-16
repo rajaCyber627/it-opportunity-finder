@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T05:32:37.186401+00:00",
+  "generated_at": "2026-12-16T20:45:54.000435+00:00",
   "counts": {
-    "total": 50,
-    "new": 7
+    "total": 53,
+    "new": 4
   },
   "health": {
     "ok": 22,
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 165,
+        "count": 164,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 259,
+        "count": 319,
         "error": ""
       },
       {
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 48,
+        "count": 49,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 159,
+        "count": 162,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 32,
+        "count": 36,
         "error": ""
       },
       {
@@ -149,6 +149,64 @@
     ]
   },
   "product_themes": [
+    {
+      "name": "Permitting & Licensing",
+      "opportunity_count": 5,
+      "agency_count": 3,
+      "state_count": 2,
+      "states": [
+        "CA",
+        "DC"
+      ],
+      "demand_score": 11,
+      "examples": [
+        {
+          "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
+          "agency": "Los Angeles County",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000q2CnBIAU",
+          "due_date": "2026-12-29",
+          "it_score": 57,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
+          "agency": "Office of the Chief Technology Officer",
+          "state": "DC",
+          "url": "https://ocp.dc.gov/service/solicitations",
+          "due_date": "2026-12-29",
+          "it_score": 57,
+          "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-17",
+          "it_score": 42,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-17",
+          "it_score": 36,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "OCA DT | TM3- Cisco DNA License Renewal",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012322&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-18",
+          "it_score": 36,
+          "source_name": "San Francisco CA — Open Bids"
+        }
+      ]
+    },
     {
       "name": "Data / Analytics / Dashboards",
       "opportunity_count": 3,
@@ -186,55 +244,6 @@
           "due_date": "2027-02-04",
           "it_score": 42,
           "source_name": "OpenGov — County of San Mateo, CA"
-        }
-      ]
-    },
-    {
-      "name": "Permitting & Licensing",
-      "opportunity_count": 4,
-      "agency_count": 2,
-      "state_count": 2,
-      "states": [
-        "CA",
-        "DC"
-      ],
-      "demand_score": 8,
-      "examples": [
-        {
-          "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
-          "agency": "Office of the Chief Technology Officer",
-          "state": "DC",
-          "url": "https://ocp.dc.gov/service/solicitations",
-          "due_date": "2026-12-29",
-          "it_score": 57,
-          "source_name": "Washington DC — Solicitations (PASS)"
-        },
-        {
-          "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-17",
-          "it_score": 42,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-17",
-          "it_score": 36,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "OCA DT | TM3- Cisco DNA License Renewal",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012322&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-18",
-          "it_score": 36,
-          "source_name": "San Francisco CA — Open Bids"
         }
       ]
     }
@@ -366,6 +375,27 @@
       ]
     },
     {
+      "id": "hf3r-utnq:233525",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000q2CnBIAU",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-16",
+      "due_date": "2026-12-29",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "software",
+        "license"
+      ]
+    },
+    {
       "id": "opengov:pasadena:237617",
       "source_name": "OpenGov — City of Pasadena, CA",
       "title": "Advanced Metering Infrastructure (AMI) System and Installation Services",
@@ -400,7 +430,7 @@
       "posted_date": "",
       "due_date": "2026-12-29",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "cloud",
@@ -490,6 +520,26 @@
       ]
     },
     {
+      "id": "planetbids:29959:149150",
+      "source_name": "PlanetBids — City of Santa Barbara, CA",
+      "title": "City TV Portable Production System (Flypack) Upgrade",
+      "description": "RFP No. 6217",
+      "agency": "City of Santa Barbara, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/29959/bo/bo-detail/149150",
+      "naics": "",
+      "psc": "20500, 28500, 80300, 88011, 90693, 90735, 91500, 92000",
+      "set_aside": "",
+      "posted_date": "2026-12-16",
+      "due_date": "2027-01-15",
+      "it_score": 56,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "system"
+      ]
+    },
+    {
       "id": "planetbids:27411:149199",
       "source_name": "PlanetBids — Inland Empire Utilities Agency, CA",
       "title": "Residential Irrigation System Enhancement (RISE) Program Study and Evaluation",
@@ -503,30 +553,10 @@
       "posted_date": "2026-12-15",
       "due_date": "2027-01-25",
       "it_score": 56,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "system"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:233436",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200393 - 15755G-CELLEBRITE SOFTWARE RENEWALS - BRAND SPECIFIC - Closing: 12/16/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pkw3gIAA",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-10",
-      "due_date": "2026-12-16",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-11",
-      "matched_keywords": [
-        "software"
       ]
     },
     {
@@ -703,7 +733,7 @@
       "posted_date": "2026-12-15",
       "due_date": "2026-12-30",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "software"
@@ -723,7 +753,7 @@
       "posted_date": "2026-09-01",
       "due_date": "2027-01-06",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "integration"
@@ -743,7 +773,7 @@
       "posted_date": "2026-12-15",
       "due_date": "2027-01-07",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "modernization"
@@ -785,6 +815,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-04",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:298739",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "Scheduling Software",
+      "description": "The San Mateo County Public Safety Communications (PSC) Department is the central emergency communications hub for the County of San Mateo, located between San Francisco, San Jose, and the East Bay. San Mateo County’s Public Safety Communications (PSC) Department supports a countywide network of emergency responders, providing critical dispatch and data routing services to law enforcement, fire, and EMS agencies in the region. PSC provides 24/7 dispatch and 911 emergency communication services for all Fire, Emergency Medical Services (EMS), and several Law Enforcement agencies within the County. The department serves a diverse population of approximately 750,000 residents across multiple municipalities, unincorporated areas, and special districts, ensuring timely, coordinated responses to public safety incidents. PSC is seeking a solution that will supplement, or modernize, existing scheduling processes and provide a centralized platform for managing personnel schedules, shifts, assignments, leave, overtime, staffing requirements, qualifications, notifications, reporting, and related workforce management activities. The solution must support the operational requirements of a public safety organization operating on a continuous, 24-hour, seven-day-a-week basis and must accommodate varying staffing levels, assignments, work rules, collective bargaining requirements, certifications, qualifications, leave policies, overtime rules, and emergency staffing needs.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/298739",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-08-31",
+      "due_date": "2027-01-23",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-16",
       "matched_keywords": [
         "software"
       ]
@@ -843,7 +893,7 @@
       "posted_date": "2026-10-16",
       "due_date": "2027-02-01",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "software"
@@ -908,6 +958,24 @@
       "matched_keywords": [
         "software"
       ]
+    },
+    {
+      "id": "planetbids:27411:148925",
+      "source_name": "PlanetBids — Inland Empire Utilities Agency, CA",
+      "title": "Advanced Water Purification Demonstration Facility (AWPDF) Chemicals",
+      "description": "RFQ-GD-26-001",
+      "agency": "Inland Empire Utilities Agency, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/27411/bo/bo-detail/148925",
+      "naics": "",
+      "psc": "01515, 01516, 01520, 01525, 11515, 17513, 17574, 17576, 18081, 19036, 19075, 88532, 88543, 88544, 88570, 88578, 88582, 88596, 89015, 89810, 96223, 98924, 99231, 99824",
+      "set_aside": "",
+      "posted_date": "2026-12-07",
+      "due_date": "2026-12-21",
+      "it_score": 50,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": []
     },
     {
       "id": "planetbids:13982:148309",
@@ -1217,7 +1285,7 @@
       "posted_date": "",
       "due_date": "2026-12-21",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "digital"
