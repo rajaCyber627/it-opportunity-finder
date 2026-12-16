@@ -1169,6 +1169,12 @@
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233502": {
     "first_seen": "2026-12-15"
   },
+  "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233503": {
+    "first_seen": "2026-12-16"
+  },
+  "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233506": {
+    "first_seen": "2026-12-16"
+  },
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:40831": {
     "first_seen": "2026-07-14"
   },
@@ -2525,6 +2531,9 @@
   "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:296543": {
     "first_seen": "2026-08-27"
   },
+  "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:299472": {
+    "first_seen": "2026-12-16"
+  },
   "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:301206": {
     "first_seen": "2026-10-28"
   },
@@ -2761,6 +2770,9 @@
   },
   "OpenGov \u2014 County of Alameda, CA::opengov:acgov:306819": {
     "first_seen": "2026-10-03"
+  },
+  "OpenGov \u2014 County of Inyo, CA::opengov:countyofinyoca:317998": {
+    "first_seen": "2026-12-16"
   },
   "OpenGov \u2014 County of Orange, CA::opengov:ocgov:218774": {
     "first_seen": "2026-08-11"
@@ -3436,6 +3448,9 @@
   },
   "PlanetBids \u2014 Inland Empire Utilities Agency, CA::planetbids:27411:148203": {
     "first_seen": "2026-11-11"
+  },
+  "PlanetBids \u2014 Inland Empire Utilities Agency, CA::planetbids:27411:149199": {
+    "first_seen": "2026-12-16"
   },
   "PlanetBids \u2014 Port of San Diego, CA::planetbids:13982:142706": {
     "first_seen": "2026-07-20"
@@ -7039,5 +7054,11 @@
   },
   "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc857706": {
     "first_seen": "2026-12-04"
+  },
+  "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc858401": {
+    "first_seen": "2026-12-16"
+  },
+  "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc859333": {
+    "first_seen": "2026-12-16"
   }
 }

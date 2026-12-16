@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T09:26:12.222596+00:00",
+  "generated_at": "2026-12-16T05:32:37.186401+00:00",
   "counts": {
-    "total": 42,
-    "new": 8
+    "total": 50,
+    "new": 7
   },
   "health": {
     "ok": 22,
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 156,
+        "count": 165,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 173,
+        "count": 259,
         "error": ""
       },
       {
@@ -83,7 +83,7 @@
       {
         "source": "Delaware — Open Bids (Statewide)",
         "ok": true,
-        "count": 39,
+        "count": 35,
         "error": ""
       },
       {
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 47,
+        "count": 48,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 158,
+        "count": 159,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 30,
+        "count": 32,
         "error": ""
       },
       {
@@ -131,7 +131,7 @@
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 24,
+        "count": 25,
         "error": ""
       },
       {
@@ -186,6 +186,55 @@
           "due_date": "2027-02-04",
           "it_score": 42,
           "source_name": "OpenGov — County of San Mateo, CA"
+        }
+      ]
+    },
+    {
+      "name": "Permitting & Licensing",
+      "opportunity_count": 4,
+      "agency_count": 2,
+      "state_count": 2,
+      "states": [
+        "CA",
+        "DC"
+      ],
+      "demand_score": 8,
+      "examples": [
+        {
+          "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
+          "agency": "Office of the Chief Technology Officer",
+          "state": "DC",
+          "url": "https://ocp.dc.gov/service/solicitations",
+          "due_date": "2026-12-29",
+          "it_score": 57,
+          "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-17",
+          "it_score": 42,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-17",
+          "it_score": 36,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "OCA DT | TM3- Cisco DNA License Renewal",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012322&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-18",
+          "it_score": 36,
+          "source_name": "San Francisco CA — Open Bids"
         }
       ]
     }
@@ -338,6 +387,48 @@
       ]
     },
     {
+      "id": "arcgis:Doc858401",
+      "source_name": "Washington DC — Solicitations (PASS)",
+      "title": "OCTO FY27 - VMWare Cloud License and Maintenance",
+      "description": "OCTO FY27 - VMWare Cloud License and Maintenance",
+      "agency": "Office of the Chief Technology Officer",
+      "state": "DC",
+      "url": "https://ocp.dc.gov/service/solicitations",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-29",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "cloud",
+        "license"
+      ]
+    },
+    {
+      "id": "opengov:ocgov:324284",
+      "source_name": "OpenGov — County of Orange, CA",
+      "title": "HVAS BAS System Software Maintenance",
+      "description": "The County of Orange, Department Name , (hereinafter referred to as County) is requesting competitive bids from qualified vendors (hereinafter referred to as Bidder) for Project Title . The County has attempted to provide all information available. It is the responsibility of each Bidder to review, evaluate, and, where necessary, request any clarification prior to submission of a bid. The awarded Contract, (hereinafter referred to as Contract) will be between the County and awarded Bidder, (hereinafter referred to as Contractor) in accordance with the model contract terms, conditions and scope of work. This is a fully electronic solicitation – only electronic bids submitted through the County’s online bidding system will be allowed; no other form of bid submittals will be accepted. Prior to submitting a bid, Bidders are advised to carefully read the instructions below, including the model contract and any solicitation attachments and/or exhibits. For assistance on uploading proposals via County’s eProcurement Portal, please contact procurement-support@opengov.com or https://help.procurement.opengov.com/en/ . All questions or requests for interpretations must be received within this solicitation's Question & Answer section as specified in the solicitation. Respondents are not to contact other County personnel with any questions or clarifications concerning this solicitation.",
+      "agency": "County of Orange",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/ocgov/projects/324284",
+      "naics": "",
+      "psc": "",
+      "set_aside": "060-3171702-MB",
+      "posted_date": "2026-11-06",
+      "due_date": "2027-01-06",
+      "it_score": 57,
+      "is_new": false,
+      "first_seen": "2026-11-18",
+      "matched_keywords": [
+        "software",
+        "system"
+      ]
+    },
+    {
       "id": "e5pk-us93:Software development/design/maintenance/support services",
       "source_name": "Baton Rouge LA — Upcoming Procurement",
       "title": "Software development/design/maintenance/support services",
@@ -356,26 +447,6 @@
       "matched_keywords": [
         "software",
         "development"
-      ]
-    },
-    {
-      "id": "planetbids:15300:148172",
-      "source_name": "PlanetBids — City of Sacramento, CA",
-      "title": "Business Operations Tax System Update",
-      "description": "P27061231001",
-      "agency": "City of Sacramento, CA",
-      "state": "CA",
-      "url": "https://vendors.planetbids.com/portal/15300/bo/bo-detail/148172",
-      "naics": "",
-      "psc": "20880, 92047, 94620, 94649",
-      "set_aside": "",
-      "posted_date": "2026-11-12",
-      "due_date": "2026-12-16",
-      "it_score": 56,
-      "is_new": false,
-      "first_seen": "2026-11-13",
-      "matched_keywords": [
-        "system"
       ]
     },
     {
@@ -399,6 +470,46 @@
       ]
     },
     {
+      "id": "planetbids:15300:148172",
+      "source_name": "PlanetBids — City of Sacramento, CA",
+      "title": "Business Operations Tax System Update",
+      "description": "P27061231001",
+      "agency": "City of Sacramento, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/15300/bo/bo-detail/148172",
+      "naics": "",
+      "psc": "20880, 92047, 94620, 94649",
+      "set_aside": "",
+      "posted_date": "2026-11-12",
+      "due_date": "2027-01-05",
+      "it_score": 56,
+      "is_new": false,
+      "first_seen": "2026-11-13",
+      "matched_keywords": [
+        "system"
+      ]
+    },
+    {
+      "id": "planetbids:27411:149199",
+      "source_name": "PlanetBids — Inland Empire Utilities Agency, CA",
+      "title": "Residential Irrigation System Enhancement (RISE) Program Study and Evaluation",
+      "description": "RFP-GD-26-007",
+      "agency": "Inland Empire Utilities Agency, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/27411/bo/bo-detail/149199",
+      "naics": "",
+      "psc": "02262, 90654, 91227, 92558, 93437, 98149",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2027-01-25",
+      "it_score": 56,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "system"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233436",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200393 - 15755G-CELLEBRITE SOFTWARE RENEWALS - BRAND SPECIFIC - Closing: 12/16/2026 12:00 PM",
@@ -419,26 +530,6 @@
       ]
     },
     {
-      "id": "hf3r-utnq:233214",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "FORMAL 2710075 EDWIN MARKHAM MS WALK-IN FREEZER MODERNIZATION (PSA)",
-      "description": "Construction",
-      "agency": "LAUSD",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oytmPIAQ",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-23",
-      "due_date": "2026-12-16",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-23",
-      "matched_keywords": [
-        "modernization"
-      ]
-    },
-    {
       "id": "eshn-8t3a:SFGOV~0000012316",
       "source_name": "San Francisco CA — Open Bids",
       "title": "OCA PUC | TM3 - Qualtrax Ideagen Software LIC RNWL",
@@ -452,7 +543,7 @@
       "posted_date": "2026-12-09",
       "due_date": "2026-12-16",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
@@ -472,7 +563,7 @@
       "posted_date": "2026-12-10",
       "due_date": "2026-12-17",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
@@ -496,6 +587,26 @@
       "first_seen": "2026-12-10",
       "matched_keywords": [
         "software"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233214",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "FORMAL 2710075 EDWIN MARKHAM MS WALK-IN FREEZER MODERNIZATION (PSA)",
+      "description": "Construction",
+      "agency": "LAUSD",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oytmPIAQ",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-11-23",
+      "due_date": "2026-12-18",
+      "it_score": 51,
+      "is_new": false,
+      "first_seen": "2026-11-23",
+      "matched_keywords": [
+        "modernization"
       ]
     },
     {
@@ -579,6 +690,66 @@
       ]
     },
     {
+      "id": "hf3r-utnq:233503",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200404 - DOCUMENT REDACTION SOFTWARE - Closing: 12/30/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pyffdIAA",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2026-12-30",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "opengov:pasadena:299472",
+      "source_name": "OpenGov — City of Pasadena, CA",
+      "title": "Tritium RTM75 50kW DC Fast Chargers, or Equivalent Units",
+      "description": "The City of Pasadena, Water and Power Department (PWP), is seeking bids from qualified contractors to furnish, deliver, install, commission, and place into service twelve (12) Tritium RTM75 50 kW DC fast chargers, or approved equivalents, to replace existing non-operational charging units at the Marengo Parking garage located at 155 E Green St, Pasadena, CA 91105. The scope of work includes removal and disposal of twelve (12) existing Tritium RT50 chargers, permit coordination, factory integration testing, installation, commissioning, connection to the City's PowerFlex network, functional testing, final inspection coordination, and site cleanup. The selected contractor shall provide all labor, materials, equipment, tools, transportation, supervision, and incidentals necessary to deliver a complete and fully operational charging system.",
+      "agency": "City of Pasadena",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/pasadena/projects/299472",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2026-IFB-MS-0522",
+      "posted_date": "2026-09-01",
+      "due_date": "2027-01-06",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "integration"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233506",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "FORMAL 2710100 GRANT SENIOR HIGH SCHOOL WALK-IN FREEZER MODERNIZATION (PSA)",
+      "description": "Construction",
+      "agency": "LAUSD",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pyzT4IAI",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-15",
+      "due_date": "2027-01-07",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "modernization"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233100",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "Alternative Design Build | RFQ #R-27023 - Menlo Avenue Elementary | Seismic Modernization Project",
@@ -632,7 +803,7 @@
       "posted_date": "2026-07-08",
       "due_date": "2027-01-23",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
@@ -659,6 +830,26 @@
       ]
     },
     {
+      "id": "opengov:countyofinyoca:317998",
+      "source_name": "OpenGov — County of Inyo, CA",
+      "title": "Public Health Vending Machines",
+      "description": "The County of Inyo Department of Health and Human Services (\"County\") is hereby soliciting proposals from qualified firms (Respondents) for the grant-funded purchase of four public health vending machines with screens, heating and cooling modules to support outdoor access, data collection software, Inyo County-branded graphic wrap, associated shipping and delivery fees, set-up, connectivity, and service agreements/warranties. These machines will be placed throughout the county, in Bishop, Big Pine, Lone Pine, and Tecopa.",
+      "agency": "County of Inyo, CA",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/countyofinyoca/projects/317998",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-10-16",
+      "due_date": "2027-02-01",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233502",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "90935 Source-to-Pay(S2P) Software, Implementation,and Support Services",
@@ -672,7 +863,7 @@
       "posted_date": "2026-12-15",
       "due_date": "2027-02-02",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
@@ -786,7 +977,7 @@
       "posted_date": "2026-12-11",
       "due_date": "2027-01-13",
       "it_score": 50,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": []
     },
@@ -861,7 +1052,7 @@
       "posted_date": "2026-12-10",
       "due_date": "2026-12-17",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "license",
@@ -966,7 +1157,7 @@
       "posted_date": "2026-12-10",
       "due_date": "2026-12-17",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "license"
@@ -986,7 +1177,7 @@
       "posted_date": "2026-12-11",
       "due_date": "2026-12-18",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "license"
@@ -1010,6 +1201,26 @@
       "first_seen": "2026-10-29",
       "matched_keywords": [
         "automation"
+      ]
+    },
+    {
+      "id": "arcgis:Doc859333",
+      "source_name": "Washington DC — Solicitations (PASS)",
+      "title": "FY27 OCTO Digital Document Accessibility Remediation Services",
+      "description": "FY27 OCTO Digital Document Accessibility Remediation Services",
+      "agency": "Office of the Chief Technology Officer",
+      "state": "DC",
+      "url": "https://ocp.dc.gov/service/solicitations",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "",
+      "due_date": "2026-12-21",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-16",
+      "matched_keywords": [
+        "digital"
       ]
     },
     {
