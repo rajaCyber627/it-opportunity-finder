@@ -2348,6 +2348,9 @@
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261030006": {
     "first_seen": "2026-11-06"
   },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261104005": {
+    "first_seen": "2026-12-17"
+  },
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261104008": {
     "first_seen": "2026-11-10"
   },
@@ -2434,6 +2437,9 @@
   },
   "OpenGov \u2014 City of Naperville, IL::opengov:naperville:328147": {
     "first_seen": "2026-11-23"
+  },
+  "OpenGov \u2014 City of Naperville, IL::opengov:naperville:329805": {
+    "first_seen": "2026-12-17"
   },
   "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:237617": {
     "first_seen": "2026-10-14"
@@ -3304,6 +3310,9 @@
   },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:331893": {
     "first_seen": "2026-12-12"
+  },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:334326": {
+    "first_seen": "2026-12-17"
   },
   "OpenGov \u2014 County of Santa Cruz, CA::opengov:santacruzcounty:287244": {
     "first_seen": "2026-09-16"

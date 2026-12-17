@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T20:45:54.000435+00:00",
+  "generated_at": "2026-12-17T17:37:19.657841+00:00",
   "counts": {
-    "total": 53,
-    "new": 4
+    "total": 54,
+    "new": 3
   },
   "health": {
     "ok": 22,
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 164,
+        "count": 162,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 319,
+        "count": 360,
         "error": ""
       },
       {
@@ -107,31 +107,31 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 49,
+        "count": 48,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 162,
+        "count": 164,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 36,
+        "count": 45,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 12,
+        "count": 10,
         "error": ""
       },
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 25,
+        "count": 26,
         "error": ""
       },
       {
@@ -209,24 +209,15 @@
     },
     {
       "name": "Data / Analytics / Dashboards",
-      "opportunity_count": 3,
-      "agency_count": 3,
+      "opportunity_count": 2,
+      "agency_count": 2,
       "state_count": 2,
       "states": [
         "CA",
         "DC"
       ],
-      "demand_score": 11,
+      "demand_score": 8,
       "examples": [
-        {
-          "title": "OCA POL | Rubrik Data Platform",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012220&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-16",
-          "it_score": 42,
-          "source_name": "San Francisco CA — Open Bids"
-        },
         {
           "title": "RFP - Provider Data Management System and Services",
           "agency": "Department of Health Care Finance",
@@ -388,7 +379,7 @@
       "posted_date": "2026-12-16",
       "due_date": "2026-12-29",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "software",
@@ -533,7 +524,7 @@
       "posted_date": "2026-12-16",
       "due_date": "2027-01-15",
       "it_score": 56,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "system"
@@ -557,26 +548,6 @@
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "system"
-      ]
-    },
-    {
-      "id": "eshn-8t3a:SFGOV~0000012316",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 - Qualtrax Ideagen Software LIC RNWL",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012316&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-09",
-      "due_date": "2026-12-16",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "software"
       ]
     },
     {
@@ -695,6 +666,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-12",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "opengov:smcgov:334326",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "NCRIC Magnet Forensics Renewal 2027",
+      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC) the County of San Mateo is seeking quotations for annual renewal of the software and support subscription of products from Magnet Forensics. Specifically, upgrading from GrayKey to GrayKey 2 and extending through 12/30/2027 (an annual term of 12/31/2026 - 12/30/2027). This should include a discount for the trade-in of existing licenses paid through 3/10/2027. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/334326",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-14",
+      "due_date": "2026-12-28",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-17",
       "matched_keywords": [
         "software"
       ]
@@ -833,7 +824,7 @@
       "posted_date": "2026-08-31",
       "due_date": "2027-01-23",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "software"
@@ -920,6 +911,26 @@
       ]
     },
     {
+      "id": "opengov:naperville:329805",
+      "source_name": "OpenGov — City of Naperville, IL",
+      "title": "Aerial Vegetation Study",
+      "description": "The bid will establish lump sum cost to provide aerial vegetation surveying in proximity to Naperville owned overhead electric facilities, compiling required data, and reporting such. The intent of the work is to facilitate a migration from a time-based, cycle trim vegetation management program (currently a 3 year cycle) to a spot trim program based on the survey. The initial year will also prove as a quality assurance for the cycle trimming done in 2026.",
+      "agency": "City of Naperville, IL",
+      "state": "IL",
+      "url": "https://procurement.opengov.com/portal/naperville/projects/329805",
+      "naics": "",
+      "psc": "",
+      "set_aside": "26-275",
+      "posted_date": "2026-11-30",
+      "due_date": "2027-02-03",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-17",
+      "matched_keywords": [
+        "migration"
+      ]
+    },
+    {
       "id": "knjg-wn2a:0522",
       "source_name": "Oregon — Active Statewide Price Agreements",
       "title": "Satellite Phones, Services and Additional Software and Equipment",
@@ -973,7 +984,7 @@
       "posted_date": "2026-12-07",
       "due_date": "2026-12-21",
       "it_score": 50,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-16",
       "matched_keywords": []
     },
@@ -1084,27 +1095,6 @@
       "is_new": false,
       "first_seen": "2026-08-05",
       "matched_keywords": []
-    },
-    {
-      "id": "eshn-8t3a:SFGOV~0000012220",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA POL | Rubrik Data Platform",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012220&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-02",
-      "due_date": "2026-12-16",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-12-08",
-      "matched_keywords": [
-        "data",
-        "platform"
-      ]
     },
     {
       "id": "eshn-8t3a:SFGOV~0000012286",
@@ -1232,6 +1222,26 @@
       ]
     },
     {
+      "id": "dg92-zbpx:20261104005",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "Information Technology and Other Consultant Services NAE",
+      "description": "Information Technology and Other Consultant Services NAE",
+      "agency": "Financial Information Services Agency",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-17",
+      "due_date": "2026-12-17",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-17",
+      "matched_keywords": [
+        "information technology"
+      ]
+    },
+    {
       "id": "eshn-8t3a:SFGOV~0000012322",
       "source_name": "San Francisco CA — Open Bids",
       "title": "OCA DT | TM3- Cisco DNA License Renewal",
@@ -1249,26 +1259,6 @@
       "first_seen": "2026-12-15",
       "matched_keywords": [
         "license"
-      ]
-    },
-    {
-      "id": "opengov:anaheim:290478",
-      "source_name": "OpenGov — City of Anaheim, CA",
-      "title": "Double-Sided Padmount Solid Dielectric Switchgear with Integrated Automation - Purchase Order",
-      "description": "The City of Anaheim (\" Anaheim \" or \" City \") Public Utilities Department (\" APU \") seeks proposals from interested respondents (\" Respondent(s) \") to procure double-sided padmount solid-dielectric insulated switchgear with integrated automation as replacements for its 12 kV live-front, air-insulated padmounted switchgear. The dead-front and encapsulated features of the new solid-dielectric insulated switches with integrated automation are expected to improve crew safety, reliability and operational flexibility. This Request for Proposals (\" RFP \") is expected to result in a proof-of-concept for additional anticipated purchases for replacing existing and installing new such switchgear at Anaheim. The selected Respondent(s) will be responsible for providing the Goods and Services described in the Scope of Work and Specifications Section and in any Attachments hereto (collectively, \" Deliverables” ). After selecting a successful Respondent, the City will issue a Purchase Order, contract, or agreement form that substantially conforms to the terms and conditions outlined in this RFP, including, but not limited to, Anaheim's standard insurance and indemnity provisions appropriate for the Deliverables contemplated herein. Any resulting agreement between the City and the successful respondent will take effect upon mutual execution after Anaheim secures all necessary approvals as required under its procurement policies, rules, and the Anaheim Municipal Code .",
-      "agency": "The City of Anaheim",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/anaheim/projects/290478",
-      "naics": "",
-      "psc": "",
-      "set_aside": "SY270000491-LR",
-      "posted_date": "2026-08-05",
-      "due_date": "2026-12-18",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-10-29",
-      "matched_keywords": [
-        "automation"
       ]
     },
     {
@@ -1309,6 +1299,26 @@
       "first_seen": "2026-12-02",
       "matched_keywords": [
         "digital"
+      ]
+    },
+    {
+      "id": "opengov:anaheim:290478",
+      "source_name": "OpenGov — City of Anaheim, CA",
+      "title": "Double-Sided Padmount Solid Dielectric Switchgear with Integrated Automation - Purchase Order",
+      "description": "The City of Anaheim (\" Anaheim \" or \" City \") Public Utilities Department (\" APU \") seeks proposals from interested respondents (\" Respondent(s) \") to procure double-sided padmount solid-dielectric insulated switchgear with integrated automation as replacements for its 12 kV live-front, air-insulated padmounted switchgear. The dead-front and encapsulated features of the new solid-dielectric insulated switches with integrated automation are expected to improve crew safety, reliability and operational flexibility. This Request for Proposals (\" RFP \") is expected to result in a proof-of-concept for additional anticipated purchases for replacing existing and installing new such switchgear at Anaheim. The selected Respondent(s) will be responsible for providing the Goods and Services described in the Scope of Work and Specifications Section and in any Attachments hereto (collectively, \" Deliverables” ). After selecting a successful Respondent, the City will issue a Purchase Order, contract, or agreement form that substantially conforms to the terms and conditions outlined in this RFP, including, but not limited to, Anaheim's standard insurance and indemnity provisions appropriate for the Deliverables contemplated herein. Any resulting agreement between the City and the successful respondent will take effect upon mutual execution after Anaheim secures all necessary approvals as required under its procurement policies, rules, and the Anaheim Municipal Code .",
+      "agency": "The City of Anaheim",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/anaheim/projects/290478",
+      "naics": "",
+      "psc": "",
+      "set_aside": "SY270000491-LR",
+      "posted_date": "2026-08-05",
+      "due_date": "2027-01-09",
+      "it_score": 36,
+      "is_new": false,
+      "first_seen": "2026-10-29",
+      "matched_keywords": [
+        "automation"
       ]
     },
     {
