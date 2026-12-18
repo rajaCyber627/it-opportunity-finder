@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T17:37:19.657841+00:00",
+  "generated_at": "2026-12-18T17:21:49.337092+00:00",
   "counts": {
-    "total": 54,
-    "new": 3
+    "total": 55,
+    "new": 6
   },
   "health": {
     "ok": 22,
@@ -11,13 +11,13 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 24,
+        "count": 22,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 162,
+        "count": 155,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 360,
+        "count": 375,
         "error": ""
       },
       {
@@ -107,7 +107,7 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 48,
+        "count": 53,
         "error": ""
       },
       {
@@ -119,25 +119,25 @@
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 45,
+        "count": 60,
         "error": ""
       },
       {
         "source": "BidNet Direct",
         "ok": true,
-        "count": 10,
+        "count": 9,
         "error": ""
       },
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 26,
+        "count": 25,
         "error": ""
       },
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 7,
+        "count": 8,
         "error": ""
       },
       {
@@ -151,14 +151,15 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 5,
-      "agency_count": 3,
-      "state_count": 2,
+      "opportunity_count": 4,
+      "agency_count": 4,
+      "state_count": 3,
       "states": [
         "CA",
-        "DC"
+        "DC",
+        "NY"
       ],
-      "demand_score": 11,
+      "demand_score": 15,
       "examples": [
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
@@ -179,24 +180,6 @@
           "source_name": "Washington DC — Solicitations (PASS)"
         },
         {
-          "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-17",
-          "it_score": 42,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-17",
-          "it_score": 36,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
           "title": "OCA DT | TM3- Cisco DNA License Renewal",
           "agency": "Office of Contract Administration",
           "state": "CA",
@@ -204,6 +187,73 @@
           "due_date": "2026-12-18",
           "it_score": 36,
           "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "Goverlan License Renewal",
+          "agency": "Transportation",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "2026-12-18",
+          "it_score": 36,
+          "source_name": "New York City — City Record (Procurement)"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Migration & Modernization",
+      "opportunity_count": 5,
+      "agency_count": 2,
+      "state_count": 2,
+      "states": [
+        "CA",
+        "NY"
+      ],
+      "demand_score": 8,
+      "examples": [
+        {
+          "title": "FORMAL 2710075 EDWIN MARKHAM MS WALK-IN FREEZER MODERNIZATION (PSA)",
+          "agency": "LAUSD",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oytmPIAQ",
+          "due_date": "2026-12-18",
+          "it_score": 51,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "Elevator Modernization - 615 W 150 St Manhattan",
+          "agency": "Housing Preservation and Development",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "2026-12-18",
+          "it_score": 51,
+          "source_name": "New York City — City Record (Procurement)"
+        },
+        {
+          "title": "DESIGN BUILD | RFQ # R-27016 - 107TH STREET ELEMENTARY | SEISMIC MODERNIZATION PROJECT",
+          "agency": "LAUSD",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000n7pXpIAI",
+          "due_date": "2026-12-21",
+          "it_score": 51,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "FORMAL 2710100 GRANT SENIOR HIGH SCHOOL WALK-IN FREEZER MODERNIZATION (PSA)",
+          "agency": "LAUSD",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pyzT4IAI",
+          "due_date": "2027-01-07",
+          "it_score": 51,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
+        },
+        {
+          "title": "Alternative Design Build | RFQ #R-27023 - Menlo Avenue Elementary | Seismic Modernization Project",
+          "agency": "LAUSD",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oeaHhIAI",
+          "due_date": "2027-01-08",
+          "it_score": 51,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
         }
       ]
     },
@@ -342,29 +392,6 @@
     }
   ],
   "opportunities": [
-    {
-      "id": "opengov:smcgov:220372",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "Facility Condition Assessment and Asset Management Solution",
-      "description": "The County of San Mateo (County) is soliciting competitive proposals from qualified firms to deliver a turnkey Facility Condition Assessment (FCA), compile a unified Master Equipment Register (MER), deploy an enterprise-grade cloud Facility Condition Information System (FCIS), and implement bi-directional integration with the County’s Computerized Maintenance Management System (CMMS) IBM Maximo Application Suite SaaS. This solicitation is structured into two distinct operational phases: PHASE 1 (BASE SCOPE) : Complete on-site baseline Facility Condition Assessments across approximately 100 facilities (~4.5 million gross square feet across 75 sites) following ASTM E2018-24 standards. Perform discrete equipment nameplate inventories and install durable 2D physical barcode tags for maintainable mechanical, electrical, plumbing, conveyance, and life-safety systems. Compile and validate a unified Master Equipment Register (MER) that establishes an identical data baseline between IBM Maximo and the FCIS. Provide, configure, and host a SaaS-based FCIS platform delivering real-time Facility Condition Index (FCI) calculations, multi-year capital renewal modeling, and localized RSMeans-based cost estimating. Format, validate, and batch-load the complete Master Equipment Register directly into the County’s IBM Maximo Application Suite environment, and establish automated synchronization between Maximo and the FCIS. PHASE 2 (OPTIONAL/ADD-ALTERNATIVE SCOPE): Develop standard, manufacturer-aligned Preventive Maintenance (PM) Job Plans, task check-sheets, and recommended service frequencies, pre-formatted for direct batch upload into Maximo Job Plans and PM Master applications.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/220372",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2026-RFP-00266",
-      "posted_date": "2025-12-03",
-      "due_date": "2026-12-18",
-      "it_score": 99,
-      "is_new": false,
-      "first_seen": "2026-11-03",
-      "matched_keywords": [
-        "application",
-        "cloud",
-        "saas",
-        "integration"
-      ]
-    },
     {
       "id": "hf3r-utnq:233525",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
@@ -551,26 +578,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012319",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 - Skillsoft Software & Services Rnwl",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012319&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-10",
-      "due_date": "2026-12-17",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233423",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200390 - 1095597 - SOFTWARE -SECURITY -CROWDSTRIKE (BRAND ONLY) - Closing: 12/18/2026 12:00 PM",
@@ -606,6 +613,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-11-23",
+      "matched_keywords": [
+        "modernization"
+      ]
+    },
+    {
+      "id": "dg92-zbpx:20261208017",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "Elevator Modernization - 615 W 150 St Manhattan",
+      "description": "Elevator Modernization - 615 W 150 St Manhattan",
+      "agency": "Housing Preservation and Development",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-18",
+      "due_date": "2026-12-18",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-18",
       "matched_keywords": [
         "modernization"
       ]
@@ -684,7 +711,7 @@
       "posted_date": "2026-12-14",
       "due_date": "2026-12-28",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-17",
       "matched_keywords": [
         "software"
@@ -924,7 +951,7 @@
       "posted_date": "2026-11-30",
       "due_date": "2027-02-03",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-17",
       "matched_keywords": [
         "migration"
@@ -1097,25 +1124,40 @@
       "matched_keywords": []
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012286",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 EXPERIENCE360 PLATFORM LICENSE RNWL",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
+      "id": "planetbids:29959:149230",
+      "source_name": "PlanetBids — City of Santa Barbara, CA",
+      "title": "Cliff Drive Urban Highway to Complete Street Transformation Project",
+      "description": "5027",
+      "agency": "City of Santa Barbara, CA",
       "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012286&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "url": "https://vendors.planetbids.com/portal/29959/bo/bo-detail/149230",
       "naics": "",
-      "psc": "",
+      "psc": "90646, 90654, 91200, 91240, 91300, 91350, 91382, 91396, 91430, 91438, 91479, 91488, 96861, 96876, 96882, 96883, 98852",
       "set_aside": "",
-      "posted_date": "2026-12-10",
-      "due_date": "2026-12-17",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "license",
-        "platform"
-      ]
+      "posted_date": "2026-12-17",
+      "due_date": "2027-01-26",
+      "it_score": 50,
+      "is_new": true,
+      "first_seen": "2026-12-18",
+      "matched_keywords": []
+    },
+    {
+      "id": "planetbids:13982:149143",
+      "source_name": "PlanetBids — Port of San Diego, CA",
+      "title": "SECURITY SERVICES",
+      "description": "26-26JR-R",
+      "agency": "Port of San Diego, CA",
+      "state": "CA",
+      "url": "https://vendors.planetbids.com/portal/13982/bo/bo-detail/149143",
+      "naics": "",
+      "psc": "68002, 91843, 99022, 99046",
+      "set_aside": "",
+      "posted_date": "2026-12-17",
+      "due_date": "2027-02-17",
+      "it_score": 50,
+      "is_new": true,
+      "first_seen": "2026-12-18",
+      "matched_keywords": []
     },
     {
       "id": "opengov:pasadena:293584",
@@ -1202,46 +1244,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012317",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3-Cyclomedia Prof Services and License",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012317&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-10",
-      "due_date": "2026-12-17",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-15",
-      "matched_keywords": [
-        "license"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:20261104005",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "Information Technology and Other Consultant Services NAE",
-      "description": "Information Technology and Other Consultant Services NAE",
-      "agency": "Financial Information Services Agency",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-17",
-      "due_date": "2026-12-17",
-      "it_score": 36,
-      "is_new": true,
-      "first_seen": "2026-12-17",
-      "matched_keywords": [
-        "information technology"
-      ]
-    },
-    {
       "id": "eshn-8t3a:SFGOV~0000012322",
       "source_name": "San Francisco CA — Open Bids",
       "title": "OCA DT | TM3- Cisco DNA License Renewal",
@@ -1257,6 +1259,26 @@
       "it_score": 36,
       "is_new": false,
       "first_seen": "2026-12-15",
+      "matched_keywords": [
+        "license"
+      ]
+    },
+    {
+      "id": "dg92-zbpx:20261211018",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "Goverlan License Renewal",
+      "description": "Goverlan License Renewal",
+      "agency": "Transportation",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-18",
+      "due_date": "2026-12-18",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-18",
       "matched_keywords": [
         "license"
       ]
@@ -1322,6 +1344,26 @@
       ]
     },
     {
+      "id": "opengov:smcgov:328774",
+      "source_name": "OpenGov — County of San Mateo, CA",
+      "title": "Analysis of Marbled Murrelet Acoustic Data",
+      "description": "The San Mateo County Parks Department (“Department”) serves nearly three million visitors every year. Visitors have many options when visiting the County’s unique park system. With 24 parks and recreation areas, over 16,000 acres of park land, and 190 miles of trail, the Department provides healthy outdoor activities, educational opportunities, and lasting memories. Due to the diversity of the park system, visitors can enjoy an array of recreational opportunities, including walking; running; hiking; biking; picnicking; horseback riding; sailing; kite surfing; fishing; camping; gardening; tidepooling; volunteering; learning; sports courts; and playing on playgrounds.",
+      "agency": "County of San Mateo",
+      "state": "CA",
+      "url": "https://procurement.opengov.com/portal/smcgov/projects/328774",
+      "naics": "",
+      "psc": "",
+      "set_aside": "2027-RFP-00254",
+      "posted_date": "2026-11-23",
+      "due_date": "2027-01-11",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-18",
+      "matched_keywords": [
+        "data"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233169",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "Graphic and Digital Designers RFQ (2026)",
@@ -1339,6 +1381,26 @@
       "first_seen": "2026-12-05",
       "matched_keywords": [
         "digital"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233019",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "INFORMATION TECHNOLOGY PROFESSIONAL SERVICES FOR THE LAPD",
+      "description": "Personal Services",
+      "agency": "Police",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000oOFVmIAO",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-18",
+      "due_date": "2027-02-25",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-18",
+      "matched_keywords": [
+        "information technology"
       ]
     },
     {

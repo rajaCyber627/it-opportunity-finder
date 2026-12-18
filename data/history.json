@@ -1112,6 +1112,9 @@
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233014": {
     "first_seen": "2026-11-11"
   },
+  "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233019": {
+    "first_seen": "2026-12-18"
+  },
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233100": {
     "first_seen": "2026-11-16"
   },
@@ -2378,6 +2381,12 @@
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261127001": {
     "first_seen": "2026-12-03"
   },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261208017": {
+    "first_seen": "2026-12-18"
+  },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261211018": {
+    "first_seen": "2026-12-18"
+  },
   "New York City \u2014 Current RFP (MOCS)::bzjf-rmtp:18-00033R": {
     "first_seen": "2026-07-14"
   },
@@ -3302,6 +3311,9 @@
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:328167": {
     "first_seen": "2026-11-21"
   },
+  "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:328774": {
+    "first_seen": "2026-12-18"
+  },
   "OpenGov \u2014 County of San Mateo, CA::opengov:smcgov:329569": {
     "first_seen": "2026-12-01"
   },
@@ -3452,6 +3464,9 @@
   "PlanetBids \u2014 City of Santa Barbara, CA::planetbids:29959:149150": {
     "first_seen": "2026-12-16"
   },
+  "PlanetBids \u2014 City of Santa Barbara, CA::planetbids:29959:149230": {
+    "first_seen": "2026-12-18"
+  },
   "PlanetBids \u2014 Inland Empire Utilities Agency, CA::planetbids:27411:144238": {
     "first_seen": "2026-07-22"
   },
@@ -3487,6 +3502,9 @@
   },
   "PlanetBids \u2014 Port of San Diego, CA::planetbids:13982:148309": {
     "first_seen": "2026-11-18"
+  },
+  "PlanetBids \u2014 Port of San Diego, CA::planetbids:13982:149143": {
+    "first_seen": "2026-12-18"
   },
   "PlanetBids \u2014 Riverside County, CA::planetbids:39475:145796": {
     "first_seen": "2026-09-24"
