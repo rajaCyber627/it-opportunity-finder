@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T16:29:06.035245+00:00",
+  "generated_at": "2026-12-20T16:46:47.508158+00:00",
   "counts": {
-    "total": 50,
+    "total": 51,
     "new": 1
   },
   "health": {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 151,
+        "count": 161,
         "error": ""
       },
       {
@@ -59,7 +59,7 @@
       {
         "source": "Texas DOT — Plan Holders (Open Lettings)",
         "ok": true,
-        "count": 390,
+        "count": 391,
         "error": ""
       },
       {
@@ -315,6 +315,27 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "hf3r-utnq:233593",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200416 - 27-0252-ACQUIA CLOUD PLATFORM RENEWAL - BRAND SPECIFIC - Closing: 12/23/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qBtzLIAS",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-19",
+      "due_date": "2026-12-23",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-20",
+      "matched_keywords": [
+        "cloud",
+        "platform"
+      ]
+    },
     {
       "id": "hf3r-utnq:233525",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
@@ -694,7 +715,7 @@
       "posted_date": "",
       "due_date": "2027-01-22",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-19",
       "matched_keywords": [
         "software"
