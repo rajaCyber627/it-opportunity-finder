@@ -3512,6 +3512,9 @@
   "PlanetBids \u2014 Port of San Diego, CA::planetbids:13982:149143": {
     "first_seen": "2026-12-18"
   },
+  "PlanetBids \u2014 Port of San Diego, CA::planetbids:13982:149181": {
+    "first_seen": "2026-12-21"
+  },
   "PlanetBids \u2014 Riverside County, CA::planetbids:39475:145796": {
     "first_seen": "2026-09-24"
   },
@@ -6907,6 +6910,9 @@
   },
   "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012299": {
     "first_seen": "2026-12-08"
+  },
+  "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012311": {
+    "first_seen": "2026-12-21"
   },
   "San Francisco CA \u2014 Open Bids::eshn-8t3a:SFGOV~0000012316": {
     "first_seen": "2026-12-15"
