@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T18:50:32.222585+00:00",
+  "generated_at": "2026-12-23T18:38:17.029280+00:00",
   "counts": {
-    "total": 56,
-    "new": 5
+    "total": 54,
+    "new": 4
   },
   "health": {
     "ok": 22,
@@ -11,13 +11,13 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 23,
+        "count": 24,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 164,
+        "count": 165,
         "error": ""
       },
       {
@@ -113,13 +113,13 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 166,
+        "count": 169,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 54,
+        "count": 53,
         "error": ""
       },
       {
@@ -151,15 +151,14 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 4,
-      "agency_count": 4,
-      "state_count": 3,
+      "opportunity_count": 2,
+      "agency_count": 2,
+      "state_count": 2,
       "states": [
         "CA",
-        "DC",
-        "NY"
+        "DC"
       ],
-      "demand_score": 15,
+      "demand_score": 8,
       "examples": [
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
@@ -178,24 +177,6 @@
           "due_date": "2026-12-29",
           "it_score": 57,
           "source_name": "Washington DC — Solicitations (PASS)"
-        },
-        {
-          "title": "OCA PUC | TM3 CUSTOM POWER SIMULATOR LICENSE",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012311&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-22",
-          "it_score": 36,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "Notice of intent to seek FCRC approval to utilize a different procedure to negotiate a non-significant sole source license agreement with SLAM Media Inc. for the non-exclusive use of City-owned trademarks on merchandise.",
-          "agency": "Small Business Services",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "2026-12-22",
-          "it_score": 36,
-          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -453,7 +434,7 @@
       "posted_date": "2026-11-24",
       "due_date": "2027-01-29",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-22",
       "matched_keywords": [
         "software",
@@ -562,41 +543,21 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000011961",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "PUC | TM3 - Kahua Software and Implementation",
-      "description": "Seeking Bids",
-      "agency": "Public Utilities Commission",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000011961&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-11-20",
-      "due_date": "2026-12-22",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-11-23",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:20261216004",
+      "id": "dg92-zbpx:20261217006",
       "source_name": "New York City — City Record (Procurement)",
-      "title": "FY'27 TT Software",
-      "description": "FY'27 TT Software",
-      "agency": "Financial Information Services Agency",
+      "title": "YellowAi Software and Services",
+      "description": "YellowAi Software and Services",
+      "agency": "Finance",
       "state": "NY",
       "url": "https://a856-cityrecord.nyc.gov/",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-22",
-      "due_date": "2026-12-22",
+      "posted_date": "2026-12-23",
+      "due_date": "2026-12-23",
       "it_score": 51,
       "is_new": true,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-23",
       "matched_keywords": [
         "software"
       ]
@@ -755,7 +716,7 @@
       "posted_date": "2025-12-16",
       "due_date": "2027-01-21",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-22",
       "matched_keywords": [
         "software"
@@ -1104,28 +1065,7 @@
       "matched_keywords": []
     },
     {
-      "id": "opengov:pasadena:293584",
-      "source_name": "OpenGov — City of Pasadena, CA",
-      "title": "Rental Registry Database and Portal",
-      "description": "The City of Pasadena Rent Stabilization Department is seeking proposals from qualified vendors to provide a comprehensive rental registry database and online portal. The selected vendor will be responsible to meet the City's need for implementing, operating, and maintaining a system that supports the requirements of City Charter Article XVIII, which governs rent stabilization in Pasadena. The Department requires a fully hosted online platform that enables landlords to register rental units, update unit and tenancy information, apply for exemptions, and pay the City’s annual rental registry fee, including any applicable late fees. The system must also allow landlords to submit any rent registration-related notices or documents mandated by the Charter or any applicable federal, state, or local laws directly to the City through the registry portal. A Rental Registry is a core, foundational tool to monitor compliance with Charter Article XVIII to ensure that rent adjustments are in compliance with local law. There are approximately 26,000+ rental units registered within the City of Pasadena Rent Stabilization Department's Rental Registry. Rental property owners are required to register on annual basis and pay a registration fee for each rental unit. Exemptions for the annual registration fee are available and processed through the Rental Registry. Outside of the annual rental registration window from September-October, rental property owners are required to utilize the system to record key events including, but not limited to, occupancy amendments, rent increases and transfer of ownerships. The Rent Stabilization launched its Rental Registry on September 2024. It contains data for approximately 26,000+ rental units. Online payments can be made via eCheck and through Payroc via debit/credit card. A key desire for the next system is to integrate with Tyler Cashiering. City Charter Article XVIII can be accessed via this link: https://library.municode.com/ca/pasadena/codes/code_of_ordinances?nodeId=CH_ARTXVIIIPAFAEQHOCHAM . Adopted regulations concerning rental registration, Chapter 9, are available on the Pasadena Rent Stabilization Website via this link: https://www.cityofpasadena.net/rent-stabilization/notices-forms-resources/#regulations",
-      "agency": "City of Pasadena",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/pasadena/projects/293584",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2026-RFP-0495",
-      "posted_date": "2026-08-13",
-      "due_date": "2026-12-22",
-      "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-10-27",
-      "matched_keywords": [
-        "portal",
-        "database"
-      ]
-    },
-    {
-      "id": "arcgis:Doc847596",
+      "id": "arcgis:Doc860147",
       "source_name": "Washington DC — Solicitations (PASS)",
       "title": "RFP - Provider Data Management System and Services",
       "description": "RFP - Provider Data Management System and Services",
@@ -1138,8 +1078,8 @@
       "posted_date": "",
       "due_date": "2027-01-08",
       "it_score": 42,
-      "is_new": false,
-      "first_seen": "2026-10-09",
+      "is_new": true,
+      "first_seen": "2026-12-23",
       "matched_keywords": [
         "system",
         "data"
@@ -1188,43 +1128,23 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012311",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 CUSTOM POWER SIMULATOR LICENSE",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012311&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-15",
-      "due_date": "2026-12-22",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-21",
-      "matched_keywords": [
-        "license"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:20261216006",
+      "id": "dg92-zbpx:20261216025",
       "source_name": "New York City — City Record (Procurement)",
-      "title": "Notice of intent to seek FCRC approval to utilize a different procedure to negotiate a non-significant sole source license agreement with SLAM Media Inc. for the non-exclusive use of City-owned trademarks on merchandise.",
-      "description": "Notice of intent to seek FCRC approval to utilize a different procedure to negotiate a non-significant sole source license agreement with SLAM Media Inc. for the non-exclusive use of City-owned trademarks on merchandise.",
-      "agency": "Small Business Services",
+      "title": "Computer-Based Test Administration Services",
+      "description": "Computer-Based Test Administration Services",
+      "agency": "Citywide Administrative Services",
       "state": "NY",
       "url": "https://a856-cityrecord.nyc.gov/",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-22",
-      "due_date": "2026-12-22",
+      "posted_date": "2026-12-23",
+      "due_date": "2026-12-23",
       "it_score": 36,
       "is_new": true,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-23",
       "matched_keywords": [
-        "license"
+        "computer"
       ]
     },
     {
@@ -1248,6 +1168,26 @@
       ]
     },
     {
+      "id": "hf3r-utnq:233640",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200425 - COMPUTER - HYPERCONVERGED SOLUTION - Closing: 12/30/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qKsntIAC",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-23",
+      "due_date": "2026-12-30",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-23",
+      "matched_keywords": [
+        "computer"
+      ]
+    },
+    {
       "id": "hf3r-utnq:233620",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200415 - COMPUTER - STORAGE - LENOVO HX650 V4 STORAGE - Closing: 12/31/2026 12:00 PM",
@@ -1261,7 +1201,7 @@
       "posted_date": "2026-12-22",
       "due_date": "2026-12-31",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-22",
       "matched_keywords": [
         "computer"

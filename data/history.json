@@ -1190,6 +1190,9 @@
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233620": {
     "first_seen": "2026-12-22"
   },
+  "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:233640": {
+    "first_seen": "2026-12-23"
+  },
   "Los Angeles County CA \u2014 RAMP Open Bids::hf3r-utnq:40831": {
     "first_seen": "2026-07-14"
   },
@@ -2401,6 +2404,12 @@
   },
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261216006": {
     "first_seen": "2026-12-22"
+  },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261216025": {
+    "first_seen": "2026-12-23"
+  },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261217006": {
+    "first_seen": "2026-12-23"
   },
   "New York City \u2014 Current RFP (MOCS)::bzjf-rmtp:18-00033R": {
     "first_seen": "2026-07-14"
@@ -7126,5 +7135,8 @@
   },
   "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc859333": {
     "first_seen": "2026-12-16"
+  },
+  "Washington DC \u2014 Solicitations (PASS)::arcgis:Doc860147": {
+    "first_seen": "2026-12-23"
   }
 }
