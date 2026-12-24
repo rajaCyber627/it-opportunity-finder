@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T18:38:17.029280+00:00",
+  "generated_at": "2026-12-24T18:16:17.496314+00:00",
   "counts": {
-    "total": 54,
-    "new": 4
+    "total": 51,
+    "new": 3
   },
   "health": {
-    "ok": 22,
+    "ok": 21,
     "total": 23,
     "sources": [
       {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 165,
+        "count": 163,
         "error": ""
       },
       {
@@ -94,9 +94,9 @@
       },
       {
         "source": "Cincinnati OH — Business Opportunities (Bids & RFPs)",
-        "ok": true,
-        "count": 486,
-        "error": ""
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError: 403 Client Error: Forbidden for url: https://data.cincinnati-oh.gov/resource/pid3-z56k.json?%24limit=500&%24order=date_due+DESC"
       },
       {
         "source": "SAM.gov (Federal)",
@@ -113,13 +113,13 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 169,
+        "count": 167,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 53,
+        "count": 41,
         "error": ""
       },
       {
@@ -131,7 +131,7 @@
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 26,
+        "count": 28,
         "error": ""
       },
       {
@@ -151,14 +151,15 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 2,
-      "agency_count": 2,
-      "state_count": 2,
+      "opportunity_count": 3,
+      "agency_count": 3,
+      "state_count": 3,
       "states": [
         "CA",
-        "DC"
+        "DC",
+        "NY"
       ],
-      "demand_score": 8,
+      "demand_score": 12,
       "examples": [
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
@@ -177,6 +178,15 @@
           "due_date": "2026-12-29",
           "it_score": 57,
           "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
+          "agency": "Parks and Recreation",
+          "state": "NY",
+          "url": "https://a856-cityrecord.nyc.gov/",
+          "due_date": "2026-12-24",
+          "it_score": 36,
+          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -316,24 +326,25 @@
   ],
   "opportunities": [
     {
-      "id": "hf3r-utnq:233593",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "RFB-IS-27200416 - 27-0252-ACQUIA CLOUD PLATFORM RENEWAL - BRAND SPECIFIC - Closing: 12/23/2026 12:00 PM",
-      "description": "Commodity",
-      "agency": "Los Angeles County",
+      "id": "opengov:pasadena:317413",
+      "source_name": "OpenGov — City of Pasadena, CA",
+      "title": "Application of Signal Performance and Safety Measures for the A-Line traffic signal network",
+      "description": "The City of Pasadena Department of Transportation (DOT) is requesting proposals from vendors with expertise in software and/or firmware solutions capable of generating Signal Performance Metrics (SPMs) for the Metro A-Line traffic signal network and identifying/recommending potential traffic signal improvements, surveillance solutions, and hardscape improvements based on those metrics. Proposed solutions should also outline processes for acquiring intersection safety data through analysis of collected information, and provide recommendations and operational strategies to support safe, efficient mobility for pedestrians, motorized, and non-motorized vehicles, while addressing congestion along the Metro A-Line adjacent corridors. The system should be capable of recommending safety strategies derived from analysis of intersection movements or by employing a safety analytics features that can evaluate and make recommendations based on intersection movements. The City is also looking for real-time analysis to determine the state of network mobility efficiency, intersection mobility performance levels evaluation, in-depth analysis of infrastructure and recommendations of needed technology(ies) to improve network efficiency. Lastly, the vendor’s proposed product should provide identification of elements that are needed to interact with current City of Pasadena Traffic Management Center (TMC) infrastructure, specifically the ability to communicate with the traffic signal controllers and identify elements that can be networked to existing infrastructure. Details on City of Pasadena traffic controllers and systems are noted in the section below, under Current Operations. This project is funded by the Los Angeles Metro, under the Measure M funding program.",
+      "agency": "City of Pasadena",
       "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qBtzLIAS",
+      "url": "https://procurement.opengov.com/portal/pasadena/projects/317413",
       "naics": "",
       "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-19",
-      "due_date": "2026-12-23",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-20",
+      "set_aside": "2026-RFP-0575",
+      "posted_date": "2026-10-14",
+      "due_date": "2027-02-04",
+      "it_score": 63,
+      "is_new": true,
+      "first_seen": "2026-12-24",
       "matched_keywords": [
-        "cloud",
-        "platform"
+        "software",
+        "application",
+        "analytics"
       ]
     },
     {
@@ -543,41 +554,21 @@
       ]
     },
     {
-      "id": "dg92-zbpx:20261217006",
+      "id": "dg92-zbpx:20261217022",
       "source_name": "New York City — City Record (Procurement)",
-      "title": "YellowAi Software and Services",
-      "description": "YellowAi Software and Services",
-      "agency": "Finance",
+      "title": "Copado Software",
+      "description": "Copado Software",
+      "agency": "Housing Preservation and Development",
       "state": "NY",
       "url": "https://a856-cityrecord.nyc.gov/",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-23",
-      "due_date": "2026-12-23",
+      "posted_date": "2026-12-24",
+      "due_date": "2026-12-24",
       "it_score": 51,
       "is_new": true,
-      "first_seen": "2026-12-23",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "opengov:smcgov:334326",
-      "source_name": "OpenGov — County of San Mateo, CA",
-      "title": "NCRIC Magnet Forensics Renewal 2027",
-      "description": "As fiduciary for the Northern California Regional Intelligence Center (NCRIC) the County of San Mateo is seeking quotations for annual renewal of the software and support subscription of products from Magnet Forensics. Specifically, upgrading from GrayKey to GrayKey 2 and extending through 12/30/2027 (an annual term of 12/31/2026 - 12/30/2027). This should include a discount for the trade-in of existing licenses paid through 3/10/2027. Please complete the Pricing Bid Table in section 3 and please also upload your competitive quotation including accurate lead times as well as any applicable freight and delivery costs for the items listed. Cost, conformity to specifications of goods, and product availability will be considered. After an evaluation of all quotations, a County purchase order is expected to be issued in association with the lowest, responsive bid received from a qualified, responsible, and manufacturer/publisher authorized vendor.",
-      "agency": "County of San Mateo",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/smcgov/projects/334326",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-14",
-      "due_date": "2026-12-28",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-17",
+      "first_seen": "2026-12-24",
       "matched_keywords": [
         "software"
       ]
@@ -620,26 +611,6 @@
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "software"
-      ]
-    },
-    {
-      "id": "opengov:pasadena:299472",
-      "source_name": "OpenGov — City of Pasadena, CA",
-      "title": "Tritium RTM75 50kW DC Fast Chargers, or Equivalent Units",
-      "description": "The City of Pasadena, Water and Power Department (PWP), is seeking bids from qualified contractors to furnish, deliver, install, commission, and place into service twelve (12) Tritium RTM75 50 kW DC fast chargers, or approved equivalents, to replace existing non-operational charging units at the Marengo Parking garage located at 155 E Green St, Pasadena, CA 91105. The scope of work includes removal and disposal of twelve (12) existing Tritium RT50 chargers, permit coordination, factory integration testing, installation, commissioning, connection to the City's PowerFlex network, functional testing, final inspection coordination, and site cleanup. The selected contractor shall provide all labor, materials, equipment, tools, transportation, supervision, and incidentals necessary to deliver a complete and fully operational charging system.",
-      "agency": "City of Pasadena",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/pasadena/projects/299472",
-      "naics": "",
-      "psc": "",
-      "set_aside": "2026-IFB-MS-0522",
-      "posted_date": "2026-09-01",
-      "due_date": "2027-01-06",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-16",
-      "matched_keywords": [
-        "integration"
       ]
     },
     {
@@ -818,26 +789,6 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-16",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
-      "id": "hf3r-utnq:233502",
-      "source_name": "Los Angeles County CA — RAMP Open Bids",
-      "title": "90935 Source-to-Pay(S2P) Software, Implementation,and Support Services",
-      "description": "Personal Services",
-      "agency": "Water & Power",
-      "state": "CA",
-      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pxRN1IAM",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-15",
-      "due_date": "2027-02-02",
-      "it_score": 51,
-      "is_new": false,
-      "first_seen": "2026-12-15",
       "matched_keywords": [
         "software"
       ]
@@ -1078,7 +1029,7 @@
       "posted_date": "",
       "due_date": "2027-01-08",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-23",
       "matched_keywords": [
         "system",
@@ -1128,23 +1079,23 @@
       ]
     },
     {
-      "id": "dg92-zbpx:20261216025",
+      "id": "dg92-zbpx:20261217017",
       "source_name": "New York City — City Record (Procurement)",
-      "title": "Computer-Based Test Administration Services",
-      "description": "Computer-Based Test Administration Services",
-      "agency": "Citywide Administrative Services",
+      "title": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
+      "description": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
+      "agency": "Parks and Recreation",
       "state": "NY",
       "url": "https://a856-cityrecord.nyc.gov/",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-23",
-      "due_date": "2026-12-23",
+      "posted_date": "2026-12-24",
+      "due_date": "2026-12-24",
       "it_score": 36,
       "is_new": true,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-12-24",
       "matched_keywords": [
-        "computer"
+        "license"
       ]
     },
     {
@@ -1181,7 +1132,7 @@
       "posted_date": "2026-12-23",
       "due_date": "2026-12-30",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-23",
       "matched_keywords": [
         "computer"

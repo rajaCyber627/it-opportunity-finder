@@ -2411,6 +2411,12 @@
   "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261217006": {
     "first_seen": "2026-12-23"
   },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261217017": {
+    "first_seen": "2026-12-24"
+  },
+  "New York City \u2014 City Record (Procurement)::dg92-zbpx:20261217022": {
+    "first_seen": "2026-12-24"
+  },
   "New York City \u2014 Current RFP (MOCS)::bzjf-rmtp:18-00033R": {
     "first_seen": "2026-07-14"
   },
@@ -2584,6 +2590,9 @@
   },
   "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:316595": {
     "first_seen": "2026-11-11"
+  },
+  "OpenGov \u2014 City of Pasadena, CA::opengov:pasadena:317413": {
+    "first_seen": "2026-12-24"
   },
   "OpenGov \u2014 City of Phoenix, AZ::opengov:phoenix:165230": {
     "first_seen": "2026-07-16"
