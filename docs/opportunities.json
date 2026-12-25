@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T18:16:17.496314+00:00",
+  "generated_at": "2026-12-25T18:17:03.001952+00:00",
   "counts": {
-    "total": 51,
-    "new": 3
+    "total": 49,
+    "new": 1
   },
   "health": {
     "ok": 21,
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 163,
+        "count": 158,
         "error": ""
       },
       {
@@ -107,19 +107,19 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 58,
+        "count": 59,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 167,
+        "count": 168,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 41,
+        "count": 40,
         "error": ""
       },
       {
@@ -137,7 +137,7 @@
       {
         "source": "Bonfire",
         "ok": true,
-        "count": 9,
+        "count": 8,
         "error": ""
       },
       {
@@ -151,15 +151,14 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 3,
-      "agency_count": 3,
-      "state_count": 3,
+      "opportunity_count": 2,
+      "agency_count": 2,
+      "state_count": 2,
       "states": [
         "CA",
-        "DC",
-        "NY"
+        "DC"
       ],
-      "demand_score": 12,
+      "demand_score": 8,
       "examples": [
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
@@ -178,15 +177,6 @@
           "due_date": "2026-12-29",
           "it_score": 57,
           "source_name": "Washington DC — Solicitations (PASS)"
-        },
-        {
-          "title": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
-          "agency": "Parks and Recreation",
-          "state": "NY",
-          "url": "https://a856-cityrecord.nyc.gov/",
-          "due_date": "2026-12-24",
-          "it_score": 36,
-          "source_name": "New York City — City Record (Procurement)"
         }
       ]
     },
@@ -339,7 +329,7 @@
       "posted_date": "2026-10-14",
       "due_date": "2027-02-04",
       "it_score": 63,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-24",
       "matched_keywords": [
         "software",
@@ -551,26 +541,6 @@
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "system"
-      ]
-    },
-    {
-      "id": "dg92-zbpx:20261217022",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "Copado Software",
-      "description": "Copado Software",
-      "agency": "Housing Preservation and Development",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-24",
-      "due_date": "2026-12-24",
-      "it_score": 51,
-      "is_new": true,
-      "first_seen": "2026-12-24",
-      "matched_keywords": [
-        "software"
       ]
     },
     {
@@ -1079,43 +1049,23 @@
       ]
     },
     {
-      "id": "dg92-zbpx:20261217017",
-      "source_name": "New York City — City Record (Procurement)",
-      "title": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
-      "description": "Notice of Award of License Agreement # R5-A-IS-SB (\u001aLicense\u001a) for the operation of the WWII Veterans War Memorial Ice Skating Rink Facility at Clove Lakes Park",
-      "agency": "Parks and Recreation",
-      "state": "NY",
-      "url": "https://a856-cityrecord.nyc.gov/",
+      "id": "hf3r-utnq:233667",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "RFB-IS-27200385 - COMPUTER - STORAGE - NETAPP - Closing: 12/30/2026 12:00 PM",
+      "description": "Commodity",
+      "agency": "Los Angeles County",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qOpEjIAK",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-24",
-      "due_date": "2026-12-24",
+      "posted_date": "2026-12-25",
+      "due_date": "2026-12-30",
       "it_score": 36,
       "is_new": true,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "matched_keywords": [
-        "license"
-      ]
-    },
-    {
-      "id": "arcgis:Doc859333",
-      "source_name": "Washington DC — Solicitations (PASS)",
-      "title": "FY27 OCTO Digital Document Accessibility Remediation Services",
-      "description": "FY27 OCTO Digital Document Accessibility Remediation Services",
-      "agency": "Office of the Chief Technology Officer",
-      "state": "DC",
-      "url": "https://ocp.dc.gov/service/solicitations",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "",
-      "due_date": "2026-12-24",
-      "it_score": 36,
-      "is_new": false,
-      "first_seen": "2026-12-16",
-      "matched_keywords": [
-        "digital"
+        "computer"
       ]
     },
     {
