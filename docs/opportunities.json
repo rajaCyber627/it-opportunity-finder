@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T18:17:03.001952+00:00",
+  "generated_at": "2026-12-26T17:16:41.458859+00:00",
   "counts": {
     "total": 49,
-    "new": 1
+    "new": 0
   },
   "health": {
     "ok": 21,
@@ -1062,7 +1062,7 @@
       "posted_date": "2026-12-25",
       "due_date": "2026-12-30",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-25",
       "matched_keywords": [
         "computer"
