@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T17:46:24.573199+00:00",
+  "generated_at": "2026-12-28T21:59:45.038875+00:00",
   "counts": {
-    "total": 49,
-    "new": 0
+    "total": 52,
+    "new": 3
   },
   "health": {
     "ok": 21,
@@ -17,13 +17,13 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 158,
+        "count": 156,
         "error": ""
       },
       {
         "source": "San Francisco CA — Open Bids",
         "ok": true,
-        "count": 31,
+        "count": 29,
         "error": ""
       },
       {
@@ -113,13 +113,13 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 168,
+        "count": 171,
         "error": ""
       },
       {
         "source": "Washington DC — Solicitations (PASS)",
         "ok": true,
-        "count": 40,
+        "count": 37,
         "error": ""
       },
       {
@@ -151,14 +151,14 @@
   "product_themes": [
     {
       "name": "Permitting & Licensing",
-      "opportunity_count": 2,
-      "agency_count": 2,
+      "opportunity_count": 3,
+      "agency_count": 3,
       "state_count": 2,
       "states": [
         "CA",
         "DC"
       ],
-      "demand_score": 8,
+      "demand_score": 11,
       "examples": [
         {
           "title": "RFB-IS-27200407 - 590669 - SOFTWARE - LICENSE - OMNISSA - Closing: 12/29/2026 12:00 PM",
@@ -177,6 +177,15 @@
           "due_date": "2026-12-29",
           "it_score": 57,
           "source_name": "Washington DC — Solicitations (PASS)"
+        },
+        {
+          "title": "OCA PUC | TM3 Smartsheet Software License",
+          "agency": "Office of Contract Administration",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012366&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2026-12-30",
+          "it_score": 57,
+          "source_name": "San Francisco CA — Open Bids"
         }
       ]
     },
@@ -208,6 +217,36 @@
           "due_date": "2027-02-04",
           "it_score": 42,
           "source_name": "OpenGov — County of San Mateo, CA"
+        }
+      ]
+    },
+    {
+      "name": "Records & Document Management (ECM)",
+      "opportunity_count": 2,
+      "agency_count": 2,
+      "state_count": 1,
+      "states": [
+        "CA"
+      ],
+      "demand_score": 7,
+      "examples": [
+        {
+          "title": "POL | NIBRS-Compliant Records Management System",
+          "agency": "Police",
+          "state": "CA",
+          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012111&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+          "due_date": "2027-02-12",
+          "it_score": 42,
+          "source_name": "San Francisco CA — Open Bids"
+        },
+        {
+          "title": "GCS-10637-S - REQUEST FOR STATEMENT OF QUALIFICATIONS (RFSQ) FOR RECORDS MANAGEMENT SERVICES - Closing: Continuous",
+          "agency": "Los Angeles County",
+          "state": "CA",
+          "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000c2b0oIAA",
+          "due_date": "2028-04-01",
+          "it_score": 36,
+          "source_name": "Los Angeles County CA — RAMP Open Bids"
         }
       ]
     }
@@ -401,6 +440,27 @@
       ]
     },
     {
+      "id": "eshn-8t3a:SFGOV~0000012366",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA PUC | TM3 Smartsheet Software License",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012366&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-24",
+      "due_date": "2026-12-30",
+      "it_score": 57,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "matched_keywords": [
+        "software",
+        "license"
+      ]
+    },
+    {
       "id": "opengov:ocgov:324284",
       "source_name": "OpenGov — County of Orange, CA",
       "title": "HVAS BAS System Software Maintenance",
@@ -541,6 +601,26 @@
       "first_seen": "2026-12-16",
       "matched_keywords": [
         "system"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012362",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "OCA DPH | TM3 Imprivata VPAM Software Renewal",
+      "description": "Seeking Bids",
+      "agency": "Office of Contract Administration",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012362&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-23",
+      "due_date": "2026-12-28",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "matched_keywords": [
+        "software"
       ]
     },
     {
@@ -1046,6 +1126,27 @@
       "matched_keywords": [
         "data",
         "analytics"
+      ]
+    },
+    {
+      "id": "eshn-8t3a:SFGOV~0000012111",
+      "source_name": "San Francisco CA — Open Bids",
+      "title": "POL | NIBRS-Compliant Records Management System",
+      "description": "Seeking Bids",
+      "agency": "Police",
+      "state": "CA",
+      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012111&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-23",
+      "due_date": "2027-02-12",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-28",
+      "matched_keywords": [
+        "system",
+        "records management"
       ]
     },
     {
