@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T21:59:45.038875+00:00",
+  "generated_at": "2026-12-29T19:35:46.041179+00:00",
   "counts": {
     "total": 52,
-    "new": 3
+    "new": 1
   },
   "health": {
     "ok": 21,
@@ -11,13 +11,13 @@
       {
         "source": "Montgomery County MD — Solicitations",
         "ok": true,
-        "count": 24,
+        "count": 23,
         "error": ""
       },
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 156,
+        "count": 151,
         "error": ""
       },
       {
@@ -83,7 +83,7 @@
       {
         "source": "Delaware — Open Bids (Statewide)",
         "ok": true,
-        "count": 42,
+        "count": 46,
         "error": ""
       },
       {
@@ -113,7 +113,7 @@
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 171,
+        "count": 168,
         "error": ""
       },
       {
@@ -131,7 +131,7 @@
       {
         "source": "Biddingo",
         "ok": true,
-        "count": 28,
+        "count": 27,
         "error": ""
       },
       {
@@ -453,7 +453,7 @@
       "posted_date": "2026-12-24",
       "due_date": "2026-12-30",
       "it_score": 57,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-28",
       "matched_keywords": [
         "software",
@@ -604,26 +604,6 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012362",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA DPH | TM3 Imprivata VPAM Software Renewal",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012362&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-      "naics": "",
-      "psc": "",
-      "set_aside": "",
-      "posted_date": "2026-12-23",
-      "due_date": "2026-12-28",
-      "it_score": 51,
-      "is_new": true,
-      "first_seen": "2026-12-28",
-      "matched_keywords": [
-        "software"
-      ]
-    },
-    {
       "id": "hf3r-utnq:233470",
       "source_name": "Los Angeles County CA — RAMP Open Bids",
       "title": "RFB-IS-27200397 - CYBERARK CONJUR ENTERPRISE SOFTWARE DISASTER RECOVERY (DR) - Closing: 12/29/2026 12:00 PM",
@@ -639,6 +619,26 @@
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-12",
+      "matched_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "dg92-zbpx:20261221035",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "CPOP - Skedulo Scheduler Software Renewal",
+      "description": "CPOP - Skedulo Scheduler Software Renewal",
+      "agency": "Parks and Recreation",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-29",
+      "due_date": "2026-12-29",
+      "it_score": 51,
+      "is_new": true,
+      "first_seen": "2026-12-29",
       "matched_keywords": [
         "software"
       ]
@@ -1066,7 +1066,7 @@
       "matched_keywords": []
     },
     {
-      "id": "arcgis:Doc860147",
+      "id": "arcgis:Doc847596",
       "source_name": "Washington DC — Solicitations (PASS)",
       "title": "RFP - Provider Data Management System and Services",
       "description": "RFP - Provider Data Management System and Services",
@@ -1080,7 +1080,7 @@
       "due_date": "2027-01-08",
       "it_score": 42,
       "is_new": false,
-      "first_seen": "2026-12-23",
+      "first_seen": "2026-10-09",
       "matched_keywords": [
         "system",
         "data"
@@ -1142,7 +1142,7 @@
       "posted_date": "2026-12-23",
       "due_date": "2027-02-12",
       "it_score": 42,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-28",
       "matched_keywords": [
         "system",
