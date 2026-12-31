@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T23:32:52.474847+00:00",
+  "generated_at": "2026-12-31T19:29:07.517836+00:00",
   "counts": {
-    "total": 46,
+    "total": 47,
     "new": 3
   },
   "health": {
@@ -17,7 +17,7 @@
       {
         "source": "Los Angeles County CA — RAMP Open Bids",
         "ok": true,
-        "count": 156,
+        "count": 163,
         "error": ""
       },
       {
@@ -107,13 +107,13 @@
       {
         "source": "PlanetBids",
         "ok": true,
-        "count": 59,
+        "count": 58,
         "error": ""
       },
       {
         "source": "OpenGov",
         "ok": true,
-        "count": 169,
+        "count": 172,
         "error": ""
       },
       {
@@ -149,37 +149,6 @@
     ]
   },
   "product_themes": [
-    {
-      "name": "Permitting & Licensing",
-      "opportunity_count": 2,
-      "agency_count": 2,
-      "state_count": 2,
-      "states": [
-        "CA",
-        "DC"
-      ],
-      "demand_score": 8,
-      "examples": [
-        {
-          "title": "OCA PUC | TM3 Smartsheet Software License",
-          "agency": "Office of Contract Administration",
-          "state": "CA",
-          "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012366&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
-          "due_date": "2026-12-30",
-          "it_score": 57,
-          "source_name": "San Francisco CA — Open Bids"
-        },
-        {
-          "title": "FY27 OCTO Gemini Enterprise License Subscription",
-          "agency": "Office of the Chief Technology Officer",
-          "state": "DC",
-          "url": "https://ocp.dc.gov/service/solicitations",
-          "due_date": "2027-01-04",
-          "it_score": 36,
-          "source_name": "Washington DC — Solicitations (PASS)"
-        }
-      ]
-    },
     {
       "name": "Data / Analytics / Dashboards",
       "opportunity_count": 2,
@@ -368,45 +337,24 @@
       ]
     },
     {
-      "id": "eshn-8t3a:SFGOV~0000012366",
-      "source_name": "San Francisco CA — Open Bids",
-      "title": "OCA PUC | TM3 Smartsheet Software License",
-      "description": "Seeking Bids",
-      "agency": "Office of Contract Administration",
-      "state": "CA",
-      "url": "https://sfcitypartner.sfgov.org/pages/Events-BS3/event-details.aspx?Page=AUC_RESP_INQ_DTL&Action=U&AUC_ID=0000012366&AUC_ROUND=1&AUC_VERSION=1&BIDDER_ID=0000000001&BIDDER_LOC=1&BIDDER_SETID=SHARE&BIDDER_TYPE=B&BUSINESS_UNIT=SFGOV",
+      "id": "dg92-zbpx:20261223021",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "EveryAction Digital Software",
+      "description": "EveryAction Digital Software",
+      "agency": "Comptroller",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
       "naics": "",
       "psc": "",
       "set_aside": "",
-      "posted_date": "2026-12-24",
-      "due_date": "2026-12-30",
+      "posted_date": "2026-12-31",
+      "due_date": "2026-12-31",
       "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-12-28",
+      "is_new": true,
+      "first_seen": "2026-12-31",
       "matched_keywords": [
         "software",
-        "license"
-      ]
-    },
-    {
-      "id": "opengov:ocgov:324284",
-      "source_name": "OpenGov — County of Orange, CA",
-      "title": "HVAS BAS System Software Maintenance",
-      "description": "The County of Orange, Department Name , (hereinafter referred to as County) is requesting competitive bids from qualified vendors (hereinafter referred to as Bidder) for Project Title . The County has attempted to provide all information available. It is the responsibility of each Bidder to review, evaluate, and, where necessary, request any clarification prior to submission of a bid. The awarded Contract, (hereinafter referred to as Contract) will be between the County and awarded Bidder, (hereinafter referred to as Contractor) in accordance with the model contract terms, conditions and scope of work. This is a fully electronic solicitation – only electronic bids submitted through the County’s online bidding system will be allowed; no other form of bid submittals will be accepted. Prior to submitting a bid, Bidders are advised to carefully read the instructions below, including the model contract and any solicitation attachments and/or exhibits. For assistance on uploading proposals via County’s eProcurement Portal, please contact procurement-support@opengov.com or https://help.procurement.opengov.com/en/ . All questions or requests for interpretations must be received within this solicitation's Question & Answer section as specified in the solicitation. Respondents are not to contact other County personnel with any questions or clarifications concerning this solicitation.",
-      "agency": "County of Orange",
-      "state": "CA",
-      "url": "https://procurement.opengov.com/portal/ocgov/projects/324284",
-      "naics": "",
-      "psc": "",
-      "set_aside": "060-3171702-MB",
-      "posted_date": "2026-11-06",
-      "due_date": "2027-01-12",
-      "it_score": 57,
-      "is_new": false,
-      "first_seen": "2026-11-18",
-      "matched_keywords": [
-        "software",
-        "system"
+        "digital"
       ]
     },
     {
@@ -563,7 +511,7 @@
       "psc": "",
       "set_aside": "2027-RFP-00043",
       "posted_date": "2026-08-12",
-      "due_date": "2027-01-09",
+      "due_date": "2027-01-16",
       "it_score": 51,
       "is_new": false,
       "first_seen": "2026-12-04",
@@ -685,7 +633,7 @@
       "posted_date": "2026-12-16",
       "due_date": "2027-01-30",
       "it_score": 51,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30",
       "matched_keywords": [
         "integration"
@@ -911,7 +859,7 @@
       "posted_date": "2026-12-29",
       "due_date": "2027-01-27",
       "it_score": 50,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30",
       "matched_keywords": []
     },
@@ -950,6 +898,27 @@
       "is_new": false,
       "first_seen": "2026-12-21",
       "matched_keywords": []
+    },
+    {
+      "id": "dg92-zbpx:20261223007",
+      "source_name": "New York City — City Record (Procurement)",
+      "title": "Website redesign and development",
+      "description": "Website redesign and development",
+      "agency": "Campaign Finance Board",
+      "state": "NY",
+      "url": "https://a856-cityrecord.nyc.gov/",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-31",
+      "due_date": "2026-12-31",
+      "it_score": 42,
+      "is_new": true,
+      "first_seen": "2026-12-31",
+      "matched_keywords": [
+        "development",
+        "website"
+      ]
     },
     {
       "id": "arcgis:Doc847596",
@@ -1089,10 +1058,30 @@
       "posted_date": "",
       "due_date": "2027-01-04",
       "it_score": 36,
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-30",
       "matched_keywords": [
         "license"
+      ]
+    },
+    {
+      "id": "hf3r-utnq:233722",
+      "source_name": "Los Angeles County CA — RAMP Open Bids",
+      "title": "147278 DIGITAL SCANNER",
+      "description": "Commodity",
+      "agency": "Water & Power",
+      "state": "CA",
+      "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000qYf4PIAS",
+      "naics": "",
+      "psc": "",
+      "set_aside": "",
+      "posted_date": "2026-12-31",
+      "due_date": "2027-01-07",
+      "it_score": 36,
+      "is_new": true,
+      "first_seen": "2026-12-31",
+      "matched_keywords": [
+        "digital"
       ]
     },
     {
